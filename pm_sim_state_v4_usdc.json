@@ -1,0 +1,131 @@
+{
+  "deposit": {
+    "route_name": "自有錢包直轉 Polygon USDC",
+    "initial_usdc": 100.0,
+    "fixed_fee": 0.02,
+    "spread_cost": 0.0,
+    "total_deposit_loss": 0.02,
+    "loss_pct": 0.02,
+    "starting_balance": 99.98
+  },
+  "route_cfg": {
+    "name": "自有錢包直轉 Polygon USDC",
+    "deposit_fixed_fee": 0.02,
+    "deposit_spread_rate": 0.0,
+    "withdraw_fixed_fee": 0.02,
+    "withdraw_spread_rate": 0.0
+  },
+  "initial_usdc": 100.0,
+  "starting_balance": 99.98,
+  "cash": 19.980005175020864,
+  "total_trading_fees_paid": 1.03043,
+  "total_slippage_cost": 0.0,
+  "positions": {
+    "5336561_0": {
+      "market_id": "5336561",
+      "question": "Will PP win the most seats in the 2026 Spanish general election?",
+      "tags": "Spain, World, Politics",
+      "outcome": "Yes",
+      "token_id": "16776682188052117519689891208085293054849422310072397287583657274883056961244",
+      "fee_rate": 0.05,
+      "fee_exp": 1.0,
+      "shares": 27.394258163488935,
+      "avg_price": 0.72,
+      "fees_paid": 0.27613,
+      "total_cost": 19.99999587771203,
+      "entry_time": "2026-11-28T13:26:40.659055+00:00"
+    },
+    "679022_1": {
+      "market_id": "679022",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "tags": "French Election, Main Election, France",
+      "outcome": "No",
+      "token_id": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
+      "fee_rate": 0.05,
+      "fee_exp": 1.0,
+      "shares": 26.819890489023155,
+      "avg_price": 0.736,
+      "fees_paid": 0.26056,
+      "total_cost": 19.999999399921045,
+      "entry_time": "2026-11-28T13:26:40.851412+00:00"
+    },
+    "4418549_0": {
+      "market_id": "4418549",
+      "question": "Will AI solve the Riemann Hypothesis in 2026?",
+      "tags": "AI, Math, Tech",
+      "outcome": "Yes",
+      "token_id": "20749841130196303837148426451451645883604233475151483773090206836677732642979",
+      "fee_rate": 0.05,
+      "fee_exp": 1.0,
+      "shares": 25.362043166197466,
+      "avg_price": 0.78,
+      "fees_paid": 0.21761,
+      "total_cost": 20.000003669634026,
+      "entry_time": "2026-11-28T13:26:41.048511+00:00"
+    },
+    "5336560_1": {
+      "market_id": "5336560",
+      "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+      "tags": "Spain, World, Politics",
+      "outcome": "No",
+      "token_id": "49147999061971946798985287705453777180122524355450136953007397106637975098991",
+      "fee_rate": 0.05,
+      "fee_exp": 1.0,
+      "shares": 27.394258163488935,
+      "avg_price": 0.72,
+      "fees_paid": 0.27613,
+      "total_cost": 19.99999587771203,
+      "entry_time": "2026-11-28T13:26:41.235264+00:00"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-11-28T13:26:40.659073+00:00",
+      "action": "BUY",
+      "question": "Will PP win the most seats in the 2026 Spanish general election?",
+      "outcome": "Yes",
+      "fee_rate": 0.05,
+      "best_ask": 0.72,
+      "avg_price": 0.72,
+      "fee_paid": 0.27613,
+      "shares": 27.39,
+      "total_cost": 20.0
+    },
+    {
+      "time": "2026-11-28T13:26:40.851423+00:00",
+      "action": "BUY",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "outcome": "No",
+      "fee_rate": 0.05,
+      "best_ask": 0.736,
+      "avg_price": 0.736,
+      "fee_paid": 0.26056,
+      "shares": 26.82,
+      "total_cost": 20.0
+    },
+    {
+      "time": "2026-11-28T13:26:41.048528+00:00",
+      "action": "BUY",
+      "question": "Will AI solve the Riemann Hypothesis in 2026?",
+      "outcome": "Yes",
+      "fee_rate": 0.05,
+      "best_ask": 0.78,
+      "avg_price": 0.78,
+      "fee_paid": 0.21761,
+      "shares": 25.36,
+      "total_cost": 20.0
+    },
+    {
+      "time": "2026-11-28T13:26:41.235276+00:00",
+      "action": "BUY",
+      "question": "Will PSOE win the most seats in the 2026 Spanish general election?",
+      "outcome": "No",
+      "fee_rate": 0.05,
+      "best_ask": 0.72,
+      "avg_price": 0.72,
+      "fee_paid": 0.27613,
+      "shares": 27.39,
+      "total_cost": 20.0
+    }
+  ]
+}
