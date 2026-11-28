@@ -1,0 +1,34 @@
+name: Run Polymarket Simulator
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 下載倉庫檔案
+        uses: actions/checkout@v4
+
+      - name: 設定 Python 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安裝必要套件
+        run: pip install requests
+
+      - name: 執行模擬機器人
+        run: python bot.py
+
+      - name: 儲存最新模擬帳本
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pm_sim_state_v4_usdc.json
+          git diff --staged --quiet || (git commit -m "Update simulator state" && git push)
