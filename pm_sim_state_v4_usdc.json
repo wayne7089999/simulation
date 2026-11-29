@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 50.0,
+  "cash": 40.0,
   "positions": [
     {
       "market_id": "7288834",
@@ -10,24 +10,11 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.841,
-      "last_bid": 0.83,
+      "last_bid": 0.82,
       "shares": 11.8906,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
       "opened_at": "2026-11-29T05:48:37.137974+00:00"
-    }
-  ],
-  "pending_orders": [
-    {
-      "market_id": "6902924",
-      "token_id": "109734544952122872732790094397916187372134394204804905930336523847646361037040",
-      "question": "Titans vs. Jaguars",
-      "outcome": "Jaguars",
-      "outcome_index": 1,
-      "limit_price": 0.871,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-29T21:05:00Z",
-      "created_ts": 1795928157.7695177
     },
     {
       "market_id": "2695678",
@@ -35,11 +22,15 @@
       "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.914,
-      "usdc_amount": 10.0,
+      "entry_price": 0.914,
+      "last_bid": 0.914,
+      "shares": 10.9409,
+      "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
-      "created_ts": 1795932984.029911
-    },
+      "opened_at": "2026-11-29T07:40:42.351823+00:00"
+    }
+  ],
+  "pending_orders": [
     {
       "market_id": "2695686",
       "token_id": "30446115040994756735976163960167805883187697808359254957130669387440187908610",
@@ -61,11 +52,33 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
       "created_ts": 1795934972.575514
+    },
+    {
+      "market_id": "7422628",
+      "token_id": "31231819126890593231410639664414232656082709449779528219771372989391688171027",
+      "question": "Counter-Strike: TheMongolz vs FlyQuest (BO1) - PGL Major Singapore Stage 2",
+      "outcome": "TheMongolz",
+      "outcome_index": 0,
+      "limit_price": 0.901,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-29T13:10:00Z",
+      "created_ts": 1795938041.7122214
+    },
+    {
+      "market_id": "6902924",
+      "token_id": "109734544952122872732790094397916187372134394204804905930336523847646361037040",
+      "question": "Titans vs. Jaguars",
+      "outcome": "Jaguars",
+      "outcome_index": 1,
+      "limit_price": 0.871,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-29T21:05:00Z",
+      "created_ts": 1795938041.7122214
     }
   ],
   "closed_trades": [],
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 0.0,
-  "updated_at": "2026-11-29T06:49:33.818752+00:00"
+  "updated_at": "2026-11-29T07:40:43.167058+00:00"
 }
