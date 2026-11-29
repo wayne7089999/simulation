@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 36.0416,
+  "cash": 26.0416,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.896,
+      "last_bid": 0.936,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -36,7 +36,7 @@
       "outcome": "Trail Blazers",
       "outcome_index": 1,
       "entry_price": 0.831,
-      "last_bid": 0.85,
+      "last_bid": 0.82,
       "shares": 12.0337,
       "cost_usdc": 10.0,
       "end_date": "2026-11-29T23:00:00Z",
@@ -65,6 +65,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-30T01:20:00Z",
       "created_ts": 1795991128.8558836
+    },
+    {
+      "market_id": "7441292",
+      "token_id": "111750318358807514311850874237584697274760476801294711049081087876578329211810",
+      "question": "Will Bitcoin dip to $58,000 on November 29?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.941,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T05:00:00Z",
+      "created_ts": 1795996569.5970364
     }
   ],
   "closed_trades": [
@@ -135,5 +146,5 @@
   "total_fees": 0.8083,
   "total_slippage": 0.0,
   "realized_pnl": -13.9584,
-  "updated_at": "2026-11-29T23:24:07.053179+00:00"
+  "updated_at": "2026-11-29T23:56:10.875845+00:00"
 }
