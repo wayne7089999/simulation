@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 52.9651,
+  "cash": 42.9651,
   "positions": [
     {
       "market_id": "7288834",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.841,
-      "last_bid": 0.85,
+      "last_bid": 0.83,
       "shares": 11.8906,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.891,
+      "last_bid": 0.903,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -49,7 +49,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.901,
+      "last_bid": 0.89,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -67,6 +67,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-29T21:05:00Z",
       "created_ts": 1795955627.6482563
+    },
+    {
+      "market_id": "7426137",
+      "token_id": "985342831073212269574178378464322595437334998995836443141424479709055980358",
+      "question": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
+      "outcome": "Iiro Vasa",
+      "outcome_index": 0,
+      "limit_price": 0.921,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-06T11:40:00Z",
+      "created_ts": 1795960503.2011216
     }
   ],
   "closed_trades": [
@@ -88,5 +99,5 @@
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 2.9651,
-  "updated_at": "2026-11-29T13:48:03.589831+00:00"
+  "updated_at": "2026-11-29T13:55:04.514148+00:00"
 }
