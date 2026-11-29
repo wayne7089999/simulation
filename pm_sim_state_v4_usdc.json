@@ -1,0 +1,35 @@
+{
+  "strategy": "v5.0_conservative_maker",
+  "initial_capital": 100.0,
+  "cash": 80.0,
+  "positions": [],
+  "pending_orders": [
+    {
+      "market_id": "2695678",
+      "token_id": "35291645172588917457521605652032084946130296187859859151580316412122619317107",
+      "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.882,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T04:59:00Z",
+      "created_ts": 1795917369.0170236
+    },
+    {
+      "market_id": "2695686",
+      "token_id": "30446115040994756735976163960167805883187697808359254957130669387440187908610",
+      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.881,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T04:59:00Z",
+      "created_ts": 1795917369.0170236
+    }
+  ],
+  "closed_trades": [],
+  "total_fees": 0.0,
+  "total_slippage": 0.0,
+  "realized_pnl": 0.0,
+  "updated_at": "2026-11-29T01:56:09.548082+00:00"
+}
