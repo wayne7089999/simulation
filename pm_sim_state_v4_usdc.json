@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.841,
-      "last_bid": 0.88,
+      "last_bid": 0.9,
       "shares": 11.8906,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -23,7 +23,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.914,
-      "last_bid": 0.913,
+      "last_bid": 0.902,
       "shares": 10.9409,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.851,
+      "last_bid": 0.822,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -44,17 +44,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7422651",
-      "token_id": "64634295617925709248884233730809251803783049649628580063843861548103601563987",
-      "question": "Map Handicap: EF (-1.5) vs Lynn Vision (+1.5)",
-      "outcome": "Eternal Fire",
-      "outcome_index": 0,
-      "limit_price": 0.941,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-29T14:20:00Z",
-      "created_ts": 1795945249.2927566
-    },
     {
       "market_id": "7424889",
       "token_id": "78674977417698761746420626218889398194787159138727292562981339887374302122992",
@@ -76,6 +65,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "created_ts": 1795948930.3174267
+    },
+    {
+      "market_id": "6902924",
+      "token_id": "109734544952122872732790094397916187372134394204804905930336523847646361037040",
+      "question": "Titans vs. Jaguars",
+      "outcome": "Jaguars",
+      "outcome_index": 1,
+      "limit_price": 0.871,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-29T21:05:00Z",
+      "created_ts": 1795955627.6482563
     }
   ],
   "closed_trades": [
@@ -97,5 +97,5 @@
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 2.9651,
-  "updated_at": "2026-11-29T11:39:32.876795+00:00"
+  "updated_at": "2026-11-29T12:33:49.287248+00:00"
 }
