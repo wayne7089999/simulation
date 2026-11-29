@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 80.0,
+  "cash": 60.0,
   "positions": [],
   "pending_orders": [
     {
@@ -25,11 +25,33 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "created_ts": 1795924750.9453928
+    },
+    {
+      "market_id": "6902924",
+      "token_id": "109734544952122872732790094397916187372134394204804905930336523847646361037040",
+      "question": "Titans vs. Jaguars",
+      "outcome": "Jaguars",
+      "outcome_index": 1,
+      "limit_price": 0.871,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-29T21:05:00Z",
+      "created_ts": 1795928157.7695177
+    },
+    {
+      "market_id": "7288834",
+      "token_id": "34707513844887842370138214996834199197865558012550969315263230796239071124712",
+      "question": "Will Bitcoin reach $62,500 in November?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.841,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-01T05:00:00Z",
+      "created_ts": 1795928157.7695177
     }
   ],
   "closed_trades": [],
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 0.0,
-  "updated_at": "2026-11-29T03:59:11.507918+00:00"
+  "updated_at": "2026-11-29T04:55:58.341732+00:00"
 }
