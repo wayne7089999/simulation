@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.841,
-      "last_bid": 0.841,
+      "last_bid": 0.82,
       "shares": 11.8906,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -18,28 +18,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "2695678",
-      "token_id": "35291645172588917457521605652032084946130296187859859151580316412122619317107",
-      "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.892,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-30T04:59:00Z",
-      "created_ts": 1795924750.9453928
-    },
-    {
-      "market_id": "2695686",
-      "token_id": "30446115040994756735976163960167805883187697808359254957130669387440187908610",
-      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "limit_price": 0.881,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-30T04:59:00Z",
-      "created_ts": 1795924750.9453928
-    },
     {
       "market_id": "6902924",
       "token_id": "109734544952122872732790094397916187372134394204804905930336523847646361037040",
@@ -50,11 +28,33 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-29T21:05:00Z",
       "created_ts": 1795928157.7695177
+    },
+    {
+      "market_id": "2695678",
+      "token_id": "35291645172588917457521605652032084946130296187859859151580316412122619317107",
+      "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.914,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T04:59:00Z",
+      "created_ts": 1795932984.029911
+    },
+    {
+      "market_id": "2695686",
+      "token_id": "30446115040994756735976163960167805883187697808359254957130669387440187908610",
+      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.891,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T04:59:00Z",
+      "created_ts": 1795932984.029911
     }
   ],
   "closed_trades": [],
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 0.0,
-  "updated_at": "2026-11-29T05:48:37.360202+00:00"
+  "updated_at": "2026-11-29T06:16:24.834201+00:00"
 }
