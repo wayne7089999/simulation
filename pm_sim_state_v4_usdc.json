@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 56.0416,
+  "cash": 66.0416,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.932,
+      "last_bid": 0.926,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -23,26 +23,14 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.983,
+      "last_bid": 0.981,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
     }
   ],
-  "pending_orders": [
-    {
-      "market_id": "7398281",
-      "token_id": "75144386331578495257122420023099868280135656231198851341187579684824738517971",
-      "question": "Will Bitcoin reach $62,000 November 23-29?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.858,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-30T05:00:00Z",
-      "created_ts": 1795980374.8638268
-    }
-  ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -111,5 +99,5 @@
   "total_fees": 0.8083,
   "total_slippage": 0.0,
   "realized_pnl": -13.9584,
-  "updated_at": "2026-11-29T21:20:18.540322+00:00"
+  "updated_at": "2026-11-29T21:26:57.058746+00:00"
 }
