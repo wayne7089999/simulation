@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.907,
+      "last_bid": 0.891,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -23,25 +23,27 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.984,
+      "last_bid": 0.98,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7058830",
       "token_id": "30659157990246066204566304196183150121353150391844514116532391636437065188000",
       "question": "Pelicans vs. Trail Blazers",
       "outcome": "Trail Blazers",
       "outcome_index": 1,
-      "limit_price": 0.831,
-      "usdc_amount": 10.0,
+      "entry_price": 0.831,
+      "last_bid": 0.831,
+      "shares": 12.0337,
+      "cost_usdc": 10.0,
       "end_date": "2026-11-29T23:00:00Z",
-      "created_ts": 1795990525.5375116
-    },
+      "opened_at": "2026-11-29T23:12:21.307022+00:00"
+    }
+  ],
+  "pending_orders": [
     {
       "market_id": "7058812",
       "token_id": "59490342765540652472651479540315795977047738195355152963363673935979337300804",
@@ -133,5 +135,5 @@
   "total_fees": 0.8083,
   "total_slippage": 0.0,
   "realized_pnl": -13.9584,
-  "updated_at": "2026-11-29T22:25:29.885980+00:00"
+  "updated_at": "2026-11-29T23:12:21.794949+00:00"
 }
