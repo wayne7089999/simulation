@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.841,
-      "last_bid": 0.82,
+      "last_bid": 0.81,
       "shares": 11.8906,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.893,
+      "last_bid": 0.919,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -62,7 +62,7 @@
       "outcome": "Iiro Vasa",
       "outcome_index": 0,
       "entry_price": 0.921,
-      "last_bid": 0.921,
+      "last_bid": 0.88,
       "shares": 10.8578,
       "cost_usdc": 10.0,
       "end_date": "2026-12-06T11:40:00Z",
@@ -101,5 +101,5 @@
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 2.9651,
-  "updated_at": "2026-11-29T14:37:17.744438+00:00"
+  "updated_at": "2026-11-29T14:53:42.888120+00:00"
 }
