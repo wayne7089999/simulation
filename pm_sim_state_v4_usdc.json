@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.822,
+      "last_bid": 0.821,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -97,5 +97,5 @@
   "total_fees": 0.0,
   "total_slippage": 0.0,
   "realized_pnl": 2.9651,
-  "updated_at": "2026-11-29T12:33:49.287248+00:00"
+  "updated_at": "2026-11-29T12:41:42.141018+00:00"
 }
