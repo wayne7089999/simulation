@@ -23,7 +23,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.922,
-      "last_bid": 0.969,
+      "last_bid": 0.977,
       "shares": 10.846,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -32,15 +32,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7456169",
-      "token_id": "11503432162948469541958482319346913640003570298579021618238339311295632999867",
-      "question": "Bogota (Los Lagartos): Jesse Flores vs Patricio Alvarado",
-      "outcome": "Patricio Alvarado",
+      "market_id": "7350617",
+      "token_id": "23159557012291462045541653594313475998237953011544638996400950855141050629171",
+      "question": "Will Bitcoin dip to $57,500 in November?",
+      "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.881,
+      "limit_price": 0.861,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-07T15:00:00Z",
-      "created_ts": 1796067266.4962187
+      "end_date": "2026-12-01T05:00:00Z",
+      "created_ts": 1796075184.435889
     }
   ],
   "closed_trades": [
@@ -167,5 +167,5 @@
   "total_fees": 1.776,
   "total_slippage": 0.0,
   "realized_pnl": -19.6581,
-  "updated_at": "2026-11-30T21:16:02.287085+00:00"
+  "updated_at": "2026-11-30T21:46:25.561268+00:00"
 }
