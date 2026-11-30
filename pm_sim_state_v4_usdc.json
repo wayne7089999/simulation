@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 23.1659,
+  "cash": 31.4816,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.97,
+      "last_bid": 0.977,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -36,37 +36,11 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.851,
-      "last_bid": 0.94,
+      "last_bid": 0.95,
       "shares": 11.7509,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
       "opened_at": "2026-11-30T03:04:02.132468+00:00"
-    },
-    {
-      "market_id": "7350617",
-      "token_id": "23159557012291462045541653594313475998237953011544638996400950855141050629171",
-      "question": "Will Bitcoin dip to $57,500 in November?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.841,
-      "last_bid": 0.77,
-      "shares": 11.8906,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-01T05:00:00Z",
-      "opened_at": "2026-11-30T12:28:45.709533+00:00"
-    }
-  ],
-  "pending_orders": [
-    {
-      "market_id": "7447881",
-      "token_id": "101588135137447410508848492666118554743389439138007261396027342525281737838302",
-      "question": "Chisinau Indoors: Lorenzo Rottoli vs Vladislav Melnic",
-      "outcome": "Lorenzo Rottoli",
-      "outcome_index": 0,
-      "limit_price": 0.901,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-07T08:30:00Z",
-      "created_ts": 1796037410.7765646
     },
     {
       "market_id": "7288612",
@@ -74,10 +48,25 @@
       "question": "Will the price of Bitcoin be above $58,000 on November 30?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.901,
-      "usdc_amount": 10.0,
+      "entry_price": 0.901,
+      "last_bid": 0.901,
+      "shares": 11.0988,
+      "cost_usdc": 10.0,
       "end_date": "2026-11-30T17:00:00Z",
-      "created_ts": 1796041724.4456449
+      "opened_at": "2026-11-30T13:57:26.122526+00:00"
+    }
+  ],
+  "pending_orders": [
+    {
+      "market_id": "7451235",
+      "token_id": "109989723438768476124149384400701905639777305385047424848255439975865751652953",
+      "question": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+      "outcome": "Natus Vincere",
+      "outcome_index": 1,
+      "limit_price": 0.921,
+      "usdc_amount": 10.0,
+      "end_date": "2026-11-30T18:35:00Z",
+      "created_ts": 1796047044.9209845
     }
   ],
   "closed_trades": [
@@ -164,10 +153,17 @@
       "reason": "到期結算勝出",
       "pnl": 0.7527,
       "closed_at": "2026-11-30T11:16:51.356105+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $57,500 in November?",
+      "outcome": "No",
+      "reason": "觸發12%硬止損",
+      "pnl": -1.6843,
+      "closed_at": "2026-11-30T13:57:25.773789+00:00"
     }
   ],
-  "total_fees": 1.0576,
+  "total_fees": 1.1842,
   "total_slippage": 0.0,
-  "realized_pnl": -16.8341,
-  "updated_at": "2026-11-30T12:31:42.536380+00:00"
+  "realized_pnl": -18.5184,
+  "updated_at": "2026-11-30T13:57:26.723765+00:00"
 }
