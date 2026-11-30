@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 31.4816,
+  "cash": 21.4816,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.977,
+      "last_bid": 0.956,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -23,7 +23,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.98,
+      "last_bid": 0.977,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.851,
-      "last_bid": 0.95,
+      "last_bid": 0.966,
       "shares": 11.7509,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -49,7 +49,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.901,
+      "last_bid": 0.84,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T17:00:00Z",
@@ -67,6 +67,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-11-30T18:35:00Z",
       "created_ts": 1796047044.9209845
+    },
+    {
+      "market_id": "6507392",
+      "token_id": "34486274497219401190105867456670397932477225968828604202014096609283683225717",
+      "question": "Will Bitcoin dip to $55,000 in November?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.947,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-01T05:00:00Z",
+      "created_ts": 1796047298.755178
     }
   ],
   "closed_trades": [
@@ -165,5 +176,5 @@
   "total_fees": 1.1842,
   "total_slippage": 0.0,
   "realized_pnl": -18.5184,
-  "updated_at": "2026-11-30T13:57:26.723765+00:00"
+  "updated_at": "2026-11-30T14:01:40.065714+00:00"
 }
