@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 26.0416,
+  "cash": 33.7462,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.936,
+      "last_bid": 0.948,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -28,19 +28,6 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7058830",
-      "token_id": "30659157990246066204566304196183150121353150391844514116532391636437065188000",
-      "question": "Pelicans vs. Trail Blazers",
-      "outcome": "Trail Blazers",
-      "outcome_index": 1,
-      "entry_price": 0.831,
-      "last_bid": 0.82,
-      "shares": 12.0337,
-      "cost_usdc": 10.0,
-      "end_date": "2026-11-29T23:00:00Z",
-      "opened_at": "2026-11-29T23:12:21.307022+00:00"
     }
   ],
   "pending_orders": [
@@ -141,10 +128,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -4.7914,
       "closed_at": "2026-11-29T21:20:18.187582+00:00"
+    },
+    {
+      "question": "Pelicans vs. Trail Blazers",
+      "outcome": "Trail Blazers",
+      "reason": "觸發12%硬止損",
+      "pnl": -2.2954,
+      "closed_at": "2026-11-30T00:24:48.005256+00:00"
     }
   ],
-  "total_fees": 0.8083,
+  "total_fees": 0.9256,
   "total_slippage": 0.0,
-  "realized_pnl": -13.9584,
-  "updated_at": "2026-11-29T23:56:10.875845+00:00"
+  "realized_pnl": -16.2538,
+  "updated_at": "2026-11-30T00:24:48.563210+00:00"
 }
