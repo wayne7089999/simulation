@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 50.3419,
+  "cash": 30.3419,
   "positions": [
     {
       "market_id": "2695686",
@@ -23,24 +23,48 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.922,
-      "last_bid": 0.977,
+      "last_bid": 0.978,
       "shares": 10.846,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
       "opened_at": "2026-11-30T18:37:42.911587+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7350617",
       "token_id": "23159557012291462045541653594313475998237953011544638996400950855141050629171",
       "question": "Will Bitcoin dip to $57,500 in November?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.861,
+      "entry_price": 0.861,
+      "last_bid": 0.861,
+      "shares": 11.6144,
+      "cost_usdc": 10.0,
+      "end_date": "2026-12-01T05:00:00Z",
+      "opened_at": "2026-11-30T22:31:11.967710+00:00"
+    }
+  ],
+  "pending_orders": [
+    {
+      "market_id": "7294261",
+      "token_id": "42823267121864523727244889322260302640296568302560009784017024942309671333108",
+      "question": "Will India win?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.933,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T22:00:00Z",
+      "created_ts": 1796077871.112618
+    },
+    {
+      "market_id": "7468912",
+      "token_id": "56767959335851513850976188064382985440352690399802248835343689303364533699601",
+      "question": "Will Bitcoin dip to $57,000 on November 30?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.918,
       "usdc_amount": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
-      "created_ts": 1796075184.435889
+      "created_ts": 1796077871.112618
     }
   ],
   "closed_trades": [
@@ -167,5 +191,5 @@
   "total_fees": 1.776,
   "total_slippage": 0.0,
   "realized_pnl": -19.6581,
-  "updated_at": "2026-11-30T21:46:25.561268+00:00"
+  "updated_at": "2026-11-30T22:31:12.616745+00:00"
 }
