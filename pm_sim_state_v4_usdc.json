@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 33.7462,
+  "cash": 53.7462,
   "positions": [
     {
       "market_id": "6507426",
@@ -31,28 +31,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7058812",
-      "token_id": "59490342765540652472651479540315795977047738195355152963363673935979337300804",
-      "question": "Heat vs. Cavaliers",
-      "outcome": "Heat",
-      "outcome_index": 0,
-      "limit_price": 0.821,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-29T23:00:00Z",
-      "created_ts": 1795991128.8558836
-    },
-    {
-      "market_id": "6902952",
-      "token_id": "15676796137270262638025698523139062883460167461171021056918764681848637876323",
-      "question": "Patriots vs. Chargers",
-      "outcome": "Patriots",
-      "outcome_index": 0,
-      "limit_price": 0.921,
-      "usdc_amount": 10.0,
-      "end_date": "2026-11-30T01:20:00Z",
-      "created_ts": 1795991128.8558836
-    },
     {
       "market_id": "7441292",
       "token_id": "111750318358807514311850874237584697274760476801294711049081087876578329211810",
@@ -140,5 +118,5 @@
   "total_fees": 0.9256,
   "total_slippage": 0.0,
   "realized_pnl": -16.2538,
-  "updated_at": "2026-11-30T00:24:48.563210+00:00"
+  "updated_at": "2026-11-30T00:47:03.883651+00:00"
 }
