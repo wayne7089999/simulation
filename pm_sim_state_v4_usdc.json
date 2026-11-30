@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 21.4816,
+  "cash": 27.3638,
   "positions": [
     {
       "market_id": "6507426",
@@ -10,7 +10,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.905,
-      "last_bid": 0.946,
+      "last_bid": 0.948,
       "shares": 11.0497,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -36,7 +36,7 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.851,
-      "last_bid": 0.977,
+      "last_bid": 0.976,
       "shares": 11.7509,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
@@ -49,24 +49,11 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.84,
+      "last_bid": 0.89,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T17:00:00Z",
       "opened_at": "2026-11-30T13:57:26.122526+00:00"
-    },
-    {
-      "market_id": "7451235",
-      "token_id": "109989723438768476124149384400701905639777305385047424848255439975865751652953",
-      "question": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
-      "outcome": "Natus Vincere",
-      "outcome_index": 1,
-      "entry_price": 0.921,
-      "last_bid": 0.921,
-      "shares": 10.8578,
-      "cost_usdc": 10.0,
-      "end_date": "2026-11-30T18:35:00Z",
-      "opened_at": "2026-11-30T15:10:18.232775+00:00"
     }
   ],
   "pending_orders": [
@@ -173,10 +160,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -1.6843,
       "closed_at": "2026-11-30T13:57:25.773789+00:00"
+    },
+    {
+      "question": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+      "outcome": "Natus Vincere",
+      "reason": "觸發12%硬止損",
+      "pnl": -4.1178,
+      "closed_at": "2026-11-30T15:14:48.271921+00:00"
     }
   ],
-  "total_fees": 1.1842,
+  "total_fees": 1.2738,
   "total_slippage": 0.0,
-  "realized_pnl": -18.5184,
-  "updated_at": "2026-11-30T15:10:18.407017+00:00"
+  "realized_pnl": -22.6362,
+  "updated_at": "2026-11-30T15:14:48.718480+00:00"
 }
