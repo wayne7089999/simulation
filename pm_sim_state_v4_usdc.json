@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 40.8757,
+  "cash": 60.8757,
   "positions": [
     {
       "market_id": "2695686",
@@ -23,37 +23,14 @@
       "outcome": "No",
       "outcome_index": 1,
       "entry_price": 0.861,
-      "last_bid": 0.972,
+      "last_bid": 0.983,
       "shares": 11.6144,
       "cost_usdc": 10.0,
       "end_date": "2026-12-01T05:00:00Z",
       "opened_at": "2026-11-30T22:31:11.967710+00:00"
     }
   ],
-  "pending_orders": [
-    {
-      "market_id": "7467158",
-      "token_id": "18948531361190728510331142945905666928106259244947419834733052642001360596459",
-      "question": "Quito: Maria Aran Teixido Garcia vs Carolina M. Alves",
-      "outcome": "Carolina M. Alves",
-      "outcome_index": 1,
-      "limit_price": 0.901,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-07T11:00:00Z",
-      "created_ts": 1796079217.0537179
-    },
-    {
-      "market_id": "7468901",
-      "token_id": "5647775381001929467588807468846417273160553369936067346843955201542045808175",
-      "question": "Will Bitcoin reach $61,000 on November 30?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.858,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-01T05:00:00Z",
-      "created_ts": 1796081889.2483954
-    }
-  ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -185,5 +162,5 @@
   "total_fees": 1.9364,
   "total_slippage": 0.0,
   "realized_pnl": -19.1243,
-  "updated_at": "2026-12-01T00:37:31.413162+00:00"
+  "updated_at": "2026-12-01T01:44:48.289605+00:00"
 }
