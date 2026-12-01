@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.975,
+      "last_bid": 0.974,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -18,17 +18,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7314360",
-      "token_id": "77903723508976373828150418145300993379996246685814396647724328432819972306530",
-      "question": "Will the price of Bitcoin be above $62,000 on December 1?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.912,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-01T17:00:00Z",
-      "created_ts": 1796133522.3043299
-    },
     {
       "market_id": "7314356",
       "token_id": "57187889026738731064248081980009088587955039575865528993997097072931786538073",
@@ -39,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-01T17:00:00Z",
       "created_ts": 1796139277.6428957
+    },
+    {
+      "market_id": "7476871",
+      "token_id": "84877517520971427073122065917122949386807243948402922719978360645866886429816",
+      "question": "Soma Bay 2: Marwan Ehab vs Ivan Marrero",
+      "outcome": "Ivan Marrero",
+      "outcome_index": 1,
+      "limit_price": 0.841,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-08T09:00:00Z",
+      "created_ts": 1796141038.2216806
     }
   ],
   "closed_trades": [
@@ -186,5 +186,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -19.2597,
-  "updated_at": "2026-12-01T15:34:38.286560+00:00"
+  "updated_at": "2026-12-01T16:03:59.140571+00:00"
 }
