@@ -19,15 +19,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7136794",
-      "token_id": "44773601411724797514909235144226861721297958184232888802828117539713871886346",
-      "question": "Hornets vs. Celtics",
-      "outcome": "Celtics",
-      "outcome_index": 1,
-      "limit_price": 0.831,
+      "market_id": "7477396",
+      "token_id": "58838860093108483970142501153495240537203853643188263119356479455505583364661",
+      "question": "Angers: Elena Pridankina vs Lisa Pigato",
+      "outcome": "Elena Pridankina",
+      "outcome_index": 0,
+      "limit_price": 0.841,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-03T00:30:00Z",
-      "created_ts": 1796239934.5451517
+      "end_date": "2026-12-09T09:00:00Z",
+      "created_ts": 1796247327.5049288
     }
   ],
   "closed_trades": [
@@ -189,5 +189,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -28.5186,
-  "updated_at": "2026-12-02T21:11:37.201515+00:00"
+  "updated_at": "2026-12-02T21:35:28.076602+00:00"
 }
