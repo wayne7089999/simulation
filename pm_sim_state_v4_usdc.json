@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 51.4814,
+  "cash": 41.4814,
   "positions": [
     {
       "market_id": "2695686",
@@ -19,15 +19,26 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7500837",
-      "token_id": "64435294124849990871924200842820995836058111156911847297760045704342853279771",
-      "question": "Chisinau 2: Luka Lopatic vs Nikita Bilozertsev",
-      "outcome": "Luka Lopatic",
-      "outcome_index": 0,
-      "limit_price": 0.833,
+      "market_id": "7490563",
+      "token_id": "67490516290595428540156930867826453393406070653900165464980435952151398080473",
+      "question": "Angers: Jessika Ponchet vs Teodora Kostovic",
+      "outcome": "Teodora Kostovic",
+      "outcome_index": 1,
+      "limit_price": 0.941,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-09T08:00:00Z",
-      "created_ts": 1796217124.8427334
+      "end_date": "2026-12-09T09:00:00Z",
+      "created_ts": 1796225773.246312
+    },
+    {
+      "market_id": "7487069",
+      "token_id": "75010260699475185979571176666547084674066279166725107201983704217539973848468",
+      "question": "Temuco: Carlos Maria Zarate vs Matt Kuhar",
+      "outcome": "Carlos Maria Zarate",
+      "outcome_index": 0,
+      "limit_price": 0.881,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-08T03:00:00Z",
+      "created_ts": 1796225773.246312
     }
   ],
   "closed_trades": [
@@ -189,5 +200,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -28.5186,
-  "updated_at": "2026-12-02T15:08:20.229465+00:00"
+  "updated_at": "2026-12-02T15:36:14.359399+00:00"
 }
