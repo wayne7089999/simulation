@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 41.4814,
+  "cash": 31.4814,
   "positions": [
     {
       "market_id": "2695686",
@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.972,
+      "last_bid": 0.974,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -39,6 +39,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-08T03:00:00Z",
       "created_ts": 1796225773.246312
+    },
+    {
+      "market_id": "7136794",
+      "token_id": "44773601411724797514909235144226861721297958184232888802828117539713871886346",
+      "question": "Hornets vs. Celtics",
+      "outcome": "Celtics",
+      "outcome_index": 1,
+      "limit_price": 0.831,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T00:30:00Z",
+      "created_ts": 1796231290.363181
     }
   ],
   "closed_trades": [
@@ -200,5 +211,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -28.5186,
-  "updated_at": "2026-12-02T15:36:14.359399+00:00"
+  "updated_at": "2026-12-02T17:08:11.484055+00:00"
 }
