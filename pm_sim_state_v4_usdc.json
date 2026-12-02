@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 41.4814,
+  "cash": 51.4814,
   "positions": [
     {
       "market_id": "2695686",
@@ -18,17 +18,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7501353",
-      "token_id": "23748915645950684161375416053084810933352665937193051064720587367725167580022",
-      "question": "Dota 2: DO KONCA vs LEGION - Game 2 Winner",
-      "outcome": "DO KONCA",
-      "outcome_index": 0,
-      "limit_price": 0.941,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-02T17:00:00Z",
-      "created_ts": 1796215590.5266802
-    },
     {
       "market_id": "7500837",
       "token_id": "64435294124849990871924200842820995836058111156911847297760045704342853279771",
@@ -200,5 +189,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -28.5186,
-  "updated_at": "2026-12-02T13:12:05.580783+00:00"
+  "updated_at": "2026-12-02T15:08:20.229465+00:00"
 }
