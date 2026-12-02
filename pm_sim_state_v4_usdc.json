@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 51.4814,
+  "cash": 31.4814,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,6 +15,19 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
+    },
+    {
+      "market_id": "7499691",
+      "token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "question": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Vitality",
+      "outcome_index": 0,
+      "entry_price": 0.851,
+      "last_bid": 0.851,
+      "shares": 11.7509,
+      "cost_usdc": 10.0,
+      "end_date": "2026-12-02T15:30:00Z",
+      "opened_at": "2026-12-02T10:59:29.781025+00:00"
     }
   ],
   "pending_orders": [
@@ -30,15 +43,26 @@
       "created_ts": 1796207968.464281
     },
     {
-      "market_id": "7499691",
-      "token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
-      "question": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Vitality",
+      "market_id": "7445260",
+      "token_id": "45132838167743318671640115598014986853237061251320805913237304851138187920432",
+      "question": "England Tour of Australia T20s: Australia vs England",
+      "outcome": "Australia",
       "outcome_index": 0,
-      "limit_price": 0.851,
+      "limit_price": 0.911,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-02T15:30:00Z",
-      "created_ts": 1796207968.464281
+      "end_date": "2026-12-09T08:15:00Z",
+      "created_ts": 1796209169.001516
+    },
+    {
+      "market_id": "7430470",
+      "token_id": "67999182075897152836932979085915389052808303972241345119582564628033446505182",
+      "question": "Angers: Veronika Podrez vs Mariam Bolkvadze",
+      "outcome": "Veronika Podrez",
+      "outcome_index": 0,
+      "limit_price": 0.941,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-07T09:00:00Z",
+      "created_ts": 1796209169.001516
     }
   ],
   "closed_trades": [
@@ -193,5 +217,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -18.5186,
-  "updated_at": "2026-12-02T10:39:29.183047+00:00"
+  "updated_at": "2026-12-02T10:59:30.382990+00:00"
 }
