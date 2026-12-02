@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.973,
+      "last_bid": 0.971,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -32,17 +32,6 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7504305",
-      "token_id": "107564323821629794184134844087925513945275636492533933674256431120850964076764",
-      "question": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Natus Vincere",
-      "outcome_index": 1,
-      "limit_price": 0.851,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-02T15:30:00Z",
-      "created_ts": 1796207968.464281
-    },
-    {
       "market_id": "7445260",
       "token_id": "45132838167743318671640115598014986853237061251320805913237304851138187920432",
       "question": "England Tour of Australia T20s: Australia vs England",
@@ -63,6 +52,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-07T09:00:00Z",
       "created_ts": 1796209169.001516
+    },
+    {
+      "market_id": "7501353",
+      "token_id": "23748915645950684161375416053084810933352665937193051064720587367725167580022",
+      "question": "Dota 2: DO KONCA vs LEGION - Game 2 Winner",
+      "outcome": "DO KONCA",
+      "outcome_index": 0,
+      "limit_price": 0.941,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-02T17:00:00Z",
+      "created_ts": 1796215590.5266802
     }
   ],
   "closed_trades": [
@@ -217,5 +217,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -18.5186,
-  "updated_at": "2026-12-02T10:59:30.382990+00:00"
+  "updated_at": "2026-12-02T12:46:31.892025+00:00"
 }
