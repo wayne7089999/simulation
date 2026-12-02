@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 60.7403,
+  "cash": 50.7403,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,19 +15,32 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7499713",
       "token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
       "question": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
       "outcome": "Spirit",
       "outcome_index": 0,
-      "limit_price": 0.931,
-      "usdc_amount": 10.0,
+      "entry_price": 0.931,
+      "last_bid": 0.931,
+      "shares": 10.7411,
+      "cost_usdc": 10.0,
       "end_date": "2026-12-02T13:20:00Z",
-      "created_ts": 1796198453.2653341
+      "opened_at": "2026-12-02T08:26:49.520319+00:00"
+    }
+  ],
+  "pending_orders": [
+    {
+      "market_id": "7350110",
+      "token_id": "21701662529749872685034281681278977650435772533263536660577630536776357988232",
+      "question": "Will the price of Bitcoin be above $62,000 on December 2?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.93,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-02T17:00:00Z",
+      "created_ts": 1796200009.0703027
     }
   ],
   "closed_trades": [
@@ -175,5 +188,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -19.2597,
-  "updated_at": "2026-12-02T08:00:53.991568+00:00"
+  "updated_at": "2026-12-02T08:26:49.784959+00:00"
 }
