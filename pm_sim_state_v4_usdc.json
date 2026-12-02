@@ -19,17 +19,6 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7136794",
-      "token_id": "44773601411724797514909235144226861721297958184232888802828117539713871886346",
-      "question": "Hornets vs. Celtics",
-      "outcome": "Celtics",
-      "outcome_index": 1,
-      "limit_price": 0.831,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-03T00:30:00Z",
-      "created_ts": 1796231290.363181
-    },
-    {
       "market_id": "7511090",
       "token_id": "112700390801582504019921022089436405904879607511961051749688031894033161693240",
       "question": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
@@ -39,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-09T15:00:00Z",
       "created_ts": 1796238352.9309385
+    },
+    {
+      "market_id": "7136794",
+      "token_id": "44773601411724797514909235144226861721297958184232888802828117539713871886346",
+      "question": "Hornets vs. Celtics",
+      "outcome": "Celtics",
+      "outcome_index": 1,
+      "limit_price": 0.831,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T00:30:00Z",
+      "created_ts": 1796239934.5451517
     }
   ],
   "closed_trades": [
@@ -200,5 +200,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -28.5186,
-  "updated_at": "2026-12-02T19:05:54.040584+00:00"
+  "updated_at": "2026-12-02T19:32:15.550948+00:00"
 }
