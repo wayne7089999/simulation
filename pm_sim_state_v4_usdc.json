@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 31.4814,
+  "cash": 41.4814,
   "positions": [
     {
       "market_id": "2695686",
@@ -10,49 +10,14 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.971,
+      "last_bid": 0.972,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7499691",
-      "token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
-      "question": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Vitality",
-      "outcome_index": 0,
-      "entry_price": 0.851,
-      "last_bid": 0.851,
-      "shares": 11.7509,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-02T15:30:00Z",
-      "opened_at": "2026-12-02T10:59:29.781025+00:00"
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7445260",
-      "token_id": "45132838167743318671640115598014986853237061251320805913237304851138187920432",
-      "question": "England Tour of Australia T20s: Australia vs England",
-      "outcome": "Australia",
-      "outcome_index": 0,
-      "limit_price": 0.911,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-09T08:15:00Z",
-      "created_ts": 1796209169.001516
-    },
-    {
-      "market_id": "7430470",
-      "token_id": "67999182075897152836932979085915389052808303972241345119582564628033446505182",
-      "question": "Angers: Veronika Podrez vs Mariam Bolkvadze",
-      "outcome": "Veronika Podrez",
-      "outcome_index": 0,
-      "limit_price": 0.941,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-07T09:00:00Z",
-      "created_ts": 1796209169.001516
-    },
     {
       "market_id": "7501353",
       "token_id": "23748915645950684161375416053084810933352665937193051064720587367725167580022",
@@ -63,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-02T17:00:00Z",
       "created_ts": 1796215590.5266802
+    },
+    {
+      "market_id": "7500837",
+      "token_id": "64435294124849990871924200842820995836058111156911847297760045704342853279771",
+      "question": "Chisinau 2: Luka Lopatic vs Nikita Bilozertsev",
+      "outcome": "Luka Lopatic",
+      "outcome_index": 0,
+      "limit_price": 0.833,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-09T08:00:00Z",
+      "created_ts": 1796217124.8427334
     }
   ],
   "closed_trades": [
@@ -212,10 +188,17 @@
       "reason": "到期結算勝出",
       "pnl": 0.7411,
       "closed_at": "2026-12-02T10:39:28.796285+00:00"
+    },
+    {
+      "question": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Vitality",
+      "reason": "到期結算歸零",
+      "pnl": -10.0,
+      "closed_at": "2026-12-02T13:12:04.985895+00:00"
     }
   ],
   "total_fees": 2.2389,
   "total_slippage": 0.0,
-  "realized_pnl": -18.5186,
-  "updated_at": "2026-12-02T12:46:31.892025+00:00"
+  "realized_pnl": -28.5186,
+  "updated_at": "2026-12-02T13:12:05.580783+00:00"
 }
