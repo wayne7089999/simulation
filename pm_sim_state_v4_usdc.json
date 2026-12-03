@@ -19,26 +19,26 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7536657",
-      "token_id": "113206882024927120336252111023379136260837033044633251145534349955532238327533",
-      "question": "Counter-Strike: Spirit vs Nemiga (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Spirit",
+      "market_id": "7372246",
+      "token_id": "41565181095621431680461863024783217688302971896541340707550749875895768509622",
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.901,
+      "limit_price": 0.898,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-03T10:00:00Z",
-      "created_ts": 1796276792.7733953
+      "end_date": "2026-12-03T17:00:00Z",
+      "created_ts": 1796285093.453512
     },
     {
-      "market_id": "7536284",
-      "token_id": "1484504486397774611423762325384572547195629926051750346210522131871531170030",
-      "question": "Counter-Strike: MOUZ vs 100 Thieves - Map 2 Winner",
-      "outcome": "100 Thieves",
-      "outcome_index": 1,
-      "limit_price": 0.941,
+      "market_id": "7536290",
+      "token_id": "19771273382943805323764445930340782872490195827744633429369113194228458465141",
+      "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Vitality",
+      "outcome_index": 0,
+      "limit_price": 0.851,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-03T10:00:00Z",
-      "created_ts": 1796276792.7733953
+      "end_date": "2026-12-03T15:00:00Z",
+      "created_ts": 1796285093.453512
     }
   ],
   "closed_trades": [
@@ -207,5 +207,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -26.4849,
-  "updated_at": "2026-12-03T06:49:29.107436+00:00"
+  "updated_at": "2026-12-03T08:04:54.150417+00:00"
 }
