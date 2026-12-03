@@ -19,17 +19,6 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7531696",
-      "token_id": "54049199877805006506075035721570182158456920181174105910689096818500608976842",
-      "question": "Angers: Katarina Zavatska vs Clara Burel",
-      "outcome": "Clara Burel",
-      "outcome_index": 1,
-      "limit_price": 0.891,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-10T09:00:00Z",
-      "created_ts": 1796326048.0471365
-    },
-    {
       "market_id": "3215008",
       "token_id": "111662129652828266889360374468657435151479595863413519836161861837506140152890",
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
@@ -39,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
       "created_ts": 1796333171.7876341
+    },
+    {
+      "market_id": "7468917",
+      "token_id": "79853384360113000263700025833699789086012369996953247895450089261877712613348",
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.892,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-07T05:00:00Z",
+      "created_ts": 1796337940.6224275
     }
   ],
   "closed_trades": [
@@ -256,5 +256,5 @@
   "total_fees": 2.8208,
   "total_slippage": 0.0,
   "realized_pnl": -47.6452,
-  "updated_at": "2026-12-03T21:26:12.516796+00:00"
+  "updated_at": "2026-12-03T22:45:41.498135+00:00"
 }
