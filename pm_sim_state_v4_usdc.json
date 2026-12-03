@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 18.9755,
+  "cash": 34.7687,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,45 +15,19 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7468915",
-      "token_id": "32074307905300040700123543694641213615549305759802809818117757307959815463402",
-      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.847,
-      "last_bid": 0.847,
-      "shares": 11.8064,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-07T05:00:00Z",
-      "opened_at": "2026-12-03T17:41:46.430371+00:00"
-    },
-    {
-      "market_id": "7468917",
-      "token_id": "79853384360113000263700025833699789086012369996953247895450089261877712613348",
-      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.93,
-      "last_bid": 0.93,
-      "shares": 10.7527,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-07T05:00:00Z",
-      "opened_at": "2026-12-03T17:41:46.550182+00:00"
     }
   ],
   "pending_orders": [
     {
-      "market_id": "7519067",
-      "token_id": "47073148065727093373117780673445635524016178105472173935057570399832772292780",
-      "question": "Temuco: Federico Agustin Gomez vs Javier Barranco Cosano",
-      "outcome": "Federico Agustin Gomez",
-      "outcome_index": 0,
-      "limit_price": 0.861,
+      "market_id": "7397546",
+      "token_id": "76372528787376441695322722158040849651401042997733608013739048370193827949011",
+      "question": "Will the price of Bitcoin be above $56,000 on December 4?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.905,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-09T03:00:00Z",
-      "created_ts": 1796316039.8206837
+      "end_date": "2026-12-04T17:00:00Z",
+      "created_ts": 1796323463.0623856
     }
   ],
   "closed_trades": [
@@ -245,10 +219,24 @@
       "reason": "到期結算勝出",
       "pnl": 0.627,
       "closed_at": "2026-12-03T16:40:40.108684+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
+      "outcome": "No",
+      "reason": "觸發12%硬止損",
+      "pnl": -2.627,
+      "closed_at": "2026-12-03T18:44:23.617682+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "outcome": "No",
+      "reason": "觸發12%硬止損",
+      "pnl": -1.5798,
+      "closed_at": "2026-12-03T18:44:23.872762+00:00"
     }
   ],
-  "total_fees": 2.4648,
+  "total_fees": 2.7053,
   "total_slippage": 0.0,
-  "realized_pnl": -41.0245,
-  "updated_at": "2026-12-03T17:41:46.660530+00:00"
+  "realized_pnl": -45.2313,
+  "updated_at": "2026-12-03T18:44:24.334208+00:00"
 }
