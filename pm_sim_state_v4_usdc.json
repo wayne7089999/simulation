@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 34.7687,
+  "cash": 24.7687,
   "positions": [
     {
       "market_id": "2695686",
@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.973,
+      "last_bid": 0.974,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -28,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-04T17:00:00Z",
       "created_ts": 1796323463.0623856
+    },
+    {
+      "market_id": "7531696",
+      "token_id": "54049199877805006506075035721570182158456920181174105910689096818500608976842",
+      "question": "Angers: Katarina Zavatska vs Clara Burel",
+      "outcome": "Clara Burel",
+      "outcome_index": 1,
+      "limit_price": 0.891,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-10T09:00:00Z",
+      "created_ts": 1796326048.0471365
     }
   ],
   "closed_trades": [
@@ -238,5 +249,5 @@
   "total_fees": 2.7053,
   "total_slippage": 0.0,
   "realized_pnl": -45.2313,
-  "updated_at": "2026-12-03T18:44:24.334208+00:00"
+  "updated_at": "2026-12-03T19:27:28.784492+00:00"
 }
