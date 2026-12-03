@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 23.5151,
+  "cash": 17.4529,
   "positions": [
     {
       "market_id": "2695686",
@@ -10,38 +10,14 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.972,
+      "last_bid": 0.973,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7372246",
-      "token_id": "41565181095621431680461863024783217688302971896541340707550749875895768509622",
-      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "entry_price": 0.898,
-      "last_bid": 0.898,
-      "shares": 11.1359,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-03T17:00:00Z",
-      "opened_at": "2026-12-03T09:27:47.040846+00:00"
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7536290",
-      "token_id": "19771273382943805323764445930340782872490195827744633429369113194228458465141",
-      "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Vitality",
-      "outcome_index": 0,
-      "limit_price": 0.851,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-03T15:00:00Z",
-      "created_ts": 1796285093.453512
-    },
     {
       "market_id": "7372252",
       "token_id": "82512191855966682586707681708028515974280826863213816330979683606398684784295",
@@ -63,6 +39,28 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-07T05:00:00Z",
       "created_ts": 1796290066.5421908
+    },
+    {
+      "market_id": "7372243",
+      "token_id": "107089067654378371519552950293575290366098156602208164682306438411803799760848",
+      "question": "Will the price of Bitcoin be above $50,000 on December 3?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.895,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T17:00:00Z",
+      "created_ts": 1796294879.364154
+    },
+    {
+      "market_id": "7372249",
+      "token_id": "49717728633097395074295991213077596680778457811909944023781139006451415046538",
+      "question": "Will the price of Bitcoin be above $56,000 on December 3?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.881,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T17:00:00Z",
+      "created_ts": 1796294879.364154
     }
   ],
   "closed_trades": [
@@ -226,10 +224,17 @@
       "reason": "到期結算勝出",
       "pnl": 2.0337,
       "closed_at": "2026-12-03T03:24:05.329971+00:00"
+    },
+    {
+      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
+      "outcome": "Yes",
+      "reason": "觸發12%硬止損",
+      "pnl": -6.0622,
+      "closed_at": "2026-12-03T10:47:59.740553+00:00"
     }
   ],
-  "total_fees": 2.2389,
+  "total_fees": 2.2989,
   "total_slippage": 0.0,
-  "realized_pnl": -26.4849,
-  "updated_at": "2026-12-03T09:27:48.257447+00:00"
+  "realized_pnl": -32.5471,
+  "updated_at": "2026-12-03T10:48:00.386746+00:00"
 }
