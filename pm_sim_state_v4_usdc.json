@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 17.4529,
+  "cash": 18.3485,
   "positions": [
     {
       "market_id": "2695686",
@@ -17,19 +17,6 @@
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
     },
     {
-      "market_id": "7372243",
-      "token_id": "107089067654378371519552950293575290366098156602208164682306438411803799760848",
-      "question": "Will the price of Bitcoin be above $50,000 on December 3?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "entry_price": 0.895,
-      "last_bid": 0.9,
-      "shares": 11.1732,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-03T17:00:00Z",
-      "opened_at": "2026-12-03T11:58:27.107042+00:00"
-    },
-    {
       "market_id": "7536290",
       "token_id": "19771273382943805323764445930340782872490195827744633429369113194228458465141",
       "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
@@ -41,19 +28,6 @@
       "cost_usdc": 10.0,
       "end_date": "2026-12-03T16:45:00Z",
       "opened_at": "2026-12-03T13:10:27.171475+00:00"
-    },
-    {
-      "market_id": "7536644",
-      "token_id": "43407731199324846452980002310647571706772073377173128956454367234782940900516",
-      "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Natus Vincere",
-      "outcome_index": 1,
-      "entry_price": 0.871,
-      "last_bid": 0.871,
-      "shares": 11.4811,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-03T17:30:00Z",
-      "opened_at": "2026-12-03T14:14:34.802198+00:00"
     }
   ],
   "pending_orders": [
@@ -67,6 +41,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-03T17:00:00Z",
       "created_ts": 1796307273.7708466
+    },
+    {
+      "market_id": "7468915",
+      "token_id": "32074307905300040700123543694641213615549305759802809818117757307959815463402",
+      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.847,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-07T05:00:00Z",
+      "created_ts": 1796312283.6853063
     }
   ],
   "closed_trades": [
@@ -237,10 +222,24 @@
       "reason": "觸發12%硬止損",
       "pnl": -6.0622,
       "closed_at": "2026-12-03T10:47:59.740553+00:00"
+    },
+    {
+      "question": "Will the price of Bitcoin be above $50,000 on December 3?",
+      "outcome": "Yes",
+      "reason": "觸發止盈鎖利",
+      "pnl": 0.8956,
+      "closed_at": "2026-12-03T15:38:04.262860+00:00"
+    },
+    {
+      "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Natus Vincere",
+      "reason": "到期結算歸零",
+      "pnl": -10.0,
+      "closed_at": "2026-12-03T15:38:04.581634+00:00"
     }
   ],
-  "total_fees": 2.2989,
+  "total_fees": 2.4648,
   "total_slippage": 0.0,
-  "realized_pnl": -32.5471,
-  "updated_at": "2026-12-03T14:14:35.024349+00:00"
+  "realized_pnl": -41.6515,
+  "updated_at": "2026-12-03T15:38:05.269861+00:00"
 }
