@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 24.7687,
+  "cash": 22.3548,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,19 +15,6 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7397546",
-      "token_id": "76372528787376441695322722158040849651401042997733608013739048370193827949011",
-      "question": "Will the price of Bitcoin be above $56,000 on December 4?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.905,
-      "last_bid": 0.905,
-      "shares": 11.0497,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-04T17:00:00Z",
-      "opened_at": "2026-12-03T20:52:36.089644+00:00"
     }
   ],
   "pending_orders": [
@@ -41,6 +28,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-10T09:00:00Z",
       "created_ts": 1796326048.0471365
+    },
+    {
+      "market_id": "3215008",
+      "token_id": "111662129652828266889360374468657435151479595863413519836161861837506140152890",
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.942,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-09T23:59:00Z",
+      "created_ts": 1796333171.7876341
     }
   ],
   "closed_trades": [
@@ -246,10 +244,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -1.5798,
       "closed_at": "2026-12-03T18:44:23.872762+00:00"
+    },
+    {
+      "question": "Will the price of Bitcoin be above $56,000 on December 4?",
+      "outcome": "No",
+      "reason": "觸發12%硬止損",
+      "pnl": -2.4139,
+      "closed_at": "2026-12-03T21:26:12.216619+00:00"
     }
   ],
-  "total_fees": 2.7053,
+  "total_fees": 2.8208,
   "total_slippage": 0.0,
-  "realized_pnl": -45.2313,
-  "updated_at": "2026-12-03T20:52:36.217215+00:00"
+  "realized_pnl": -47.6452,
+  "updated_at": "2026-12-03T21:26:12.516796+00:00"
 }
