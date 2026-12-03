@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 43.5151,
+  "cash": 23.5151,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,20 +15,22 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7372246",
       "token_id": "41565181095621431680461863024783217688302971896541340707550749875895768509622",
       "question": "Will the price of Bitcoin be above $54,000 on December 3?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.898,
-      "usdc_amount": 10.0,
+      "entry_price": 0.898,
+      "last_bid": 0.898,
+      "shares": 11.1359,
+      "cost_usdc": 10.0,
       "end_date": "2026-12-03T17:00:00Z",
-      "created_ts": 1796285093.453512
-    },
+      "opened_at": "2026-12-03T09:27:47.040846+00:00"
+    }
+  ],
+  "pending_orders": [
     {
       "market_id": "7536290",
       "token_id": "19771273382943805323764445930340782872490195827744633429369113194228458465141",
@@ -39,6 +41,28 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-03T15:00:00Z",
       "created_ts": 1796285093.453512
+    },
+    {
+      "market_id": "7372252",
+      "token_id": "82512191855966682586707681708028515974280826863213816330979683606398684784295",
+      "question": "Will the price of Bitcoin be above $58,000 on December 3?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.911,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T17:00:00Z",
+      "created_ts": 1796290066.5421908
+    },
+    {
+      "market_id": "7468897",
+      "token_id": "50429396303590794332063559228109175796836354232877877906409622429476578945054",
+      "question": "Will Bitcoin reach $62,000 November 30-December 6?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.911,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-07T05:00:00Z",
+      "created_ts": 1796290066.5421908
     }
   ],
   "closed_trades": [
@@ -207,5 +231,5 @@
   "total_fees": 2.2389,
   "total_slippage": 0.0,
   "realized_pnl": -26.4849,
-  "updated_at": "2026-12-03T08:04:54.150417+00:00"
+  "updated_at": "2026-12-03T09:27:48.257447+00:00"
 }
