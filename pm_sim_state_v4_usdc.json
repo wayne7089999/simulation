@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 18.3485,
+  "cash": 18.9755,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,33 +15,9 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7536290",
-      "token_id": "19771273382943805323764445930340782872490195827744633429369113194228458465141",
-      "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Vitality",
-      "outcome_index": 0,
-      "entry_price": 0.941,
-      "last_bid": 0.941,
-      "shares": 10.627,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-03T16:45:00Z",
-      "opened_at": "2026-12-03T13:10:27.171475+00:00"
     }
   ],
   "pending_orders": [
-    {
-      "market_id": "7372249",
-      "token_id": "49717728633097395074295991213077596680778457811909944023781139006451415046538",
-      "question": "Will the price of Bitcoin be above $56,000 on December 3?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.913,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-03T17:00:00Z",
-      "created_ts": 1796307273.7708466
-    },
     {
       "market_id": "7468915",
       "token_id": "32074307905300040700123543694641213615549305759802809818117757307959815463402",
@@ -52,6 +28,28 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-07T05:00:00Z",
       "created_ts": 1796312283.6853063
+    },
+    {
+      "market_id": "7468917",
+      "token_id": "79853384360113000263700025833699789086012369996953247895450089261877712613348",
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.93,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-07T05:00:00Z",
+      "created_ts": 1796316039.8206837
+    },
+    {
+      "market_id": "7519067",
+      "token_id": "47073148065727093373117780673445635524016178105472173935057570399832772292780",
+      "question": "Temuco: Federico Agustin Gomez vs Javier Barranco Cosano",
+      "outcome": "Federico Agustin Gomez",
+      "outcome_index": 0,
+      "limit_price": 0.861,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-09T03:00:00Z",
+      "created_ts": 1796316039.8206837
     }
   ],
   "closed_trades": [
@@ -236,10 +234,17 @@
       "reason": "到期結算歸零",
       "pnl": -10.0,
       "closed_at": "2026-12-03T15:38:04.581634+00:00"
+    },
+    {
+      "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Vitality",
+      "reason": "到期結算勝出",
+      "pnl": 0.627,
+      "closed_at": "2026-12-03T16:40:40.108684+00:00"
     }
   ],
   "total_fees": 2.4648,
   "total_slippage": 0.0,
-  "realized_pnl": -41.6515,
-  "updated_at": "2026-12-03T15:38:05.269861+00:00"
+  "realized_pnl": -41.0245,
+  "updated_at": "2026-12-03T16:40:40.670900+00:00"
 }
