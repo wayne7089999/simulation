@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.973,
+      "last_bid": 0.971,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -23,24 +23,11 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.895,
-      "last_bid": 0.895,
+      "last_bid": 0.788,
       "shares": 11.1732,
       "cost_usdc": 10.0,
       "end_date": "2026-12-03T17:00:00Z",
       "opened_at": "2026-12-03T11:58:27.107042+00:00"
-    }
-  ],
-  "pending_orders": [
-    {
-      "market_id": "7372249",
-      "token_id": "49717728633097395074295991213077596680778457811909944023781139006451415046538",
-      "question": "Will the price of Bitcoin be above $56,000 on December 3?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.881,
-      "usdc_amount": 10.0,
-      "end_date": "2026-12-03T17:00:00Z",
-      "created_ts": 1796294879.364154
     },
     {
       "market_id": "7536290",
@@ -48,11 +35,15 @@
       "question": "Counter-Strike: Vitality vs Astralis (BO3) - PGL Major Singapore Stage 3",
       "outcome": "Vitality",
       "outcome_index": 0,
-      "limit_price": 0.941,
-      "usdc_amount": 10.0,
+      "entry_price": 0.941,
+      "last_bid": 0.941,
+      "shares": 10.627,
+      "cost_usdc": 10.0,
       "end_date": "2026-12-03T16:45:00Z",
-      "created_ts": 1796299106.1501138
-    },
+      "opened_at": "2026-12-03T13:10:27.171475+00:00"
+    }
+  ],
+  "pending_orders": [
     {
       "market_id": "7552185",
       "token_id": "556776267973523092746884582879079742444993237554090147755208042763696209920",
@@ -63,6 +54,17 @@
       "usdc_amount": 10.0,
       "end_date": "2026-12-04T05:00:00Z",
       "created_ts": 1796299106.1501138
+    },
+    {
+      "market_id": "7536644",
+      "token_id": "43407731199324846452980002310647571706772073377173128956454367234782940900516",
+      "question": "Counter-Strike: FURIA vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Natus Vincere",
+      "outcome_index": 1,
+      "limit_price": 0.871,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-03T17:30:00Z",
+      "created_ts": 1796303426.5559742
     }
   ],
   "closed_trades": [
@@ -238,5 +240,5 @@
   "total_fees": 2.2989,
   "total_slippage": 0.0,
   "realized_pnl": -32.5471,
-  "updated_at": "2026-12-03T11:58:28.042032+00:00"
+  "updated_at": "2026-12-03T13:10:27.469597+00:00"
 }
