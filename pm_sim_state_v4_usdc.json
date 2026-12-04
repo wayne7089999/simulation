@@ -23,7 +23,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.946,
-      "last_bid": 0.962,
+      "last_bid": 0.961,
       "shares": 10.5708,
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
@@ -32,15 +32,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7560156",
-      "token_id": "870838727415001204496655630812050794990666087053729961858595342996253704192",
-      "question": "Counter-Strike: FURIA vs THE ONE - Map 2 Winner",
-      "outcome": "FURIA",
+      "market_id": "7468913",
+      "token_id": "62030365566600687897367506162259319478207772734059317657938910842869167872761",
+      "question": "Will Bitcoin dip to $50,000 November 30-December 6?",
+      "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.931,
+      "limit_price": 0.879,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-04T20:20:00Z",
-      "created_ts": 1796398823.1974087
+      "end_date": "2026-12-07T05:00:00Z",
+      "created_ts": 1796406382.7901971
     }
   ],
   "closed_trades": [
@@ -272,5 +272,5 @@
   "total_fees": 3.109,
   "total_slippage": 0.0,
   "realized_pnl": -48.7256,
-  "updated_at": "2026-12-04T16:50:12.168286+00:00"
+  "updated_at": "2026-12-04T17:46:23.988573+00:00"
 }
