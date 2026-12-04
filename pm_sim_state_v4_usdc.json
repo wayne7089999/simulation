@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 21.2744,
+  "cash": 17.439,
   "positions": [
     {
       "market_id": "2695686",
@@ -28,22 +28,21 @@
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
       "opened_at": "2026-12-04T04:19:57.693949+00:00"
-    },
-    {
-      "market_id": "7562211",
-      "token_id": "21211831870676323908844230202047586384943144489500160045544080547733186610364",
-      "question": "Will Bitcoin dip to $42,000 November 30-December 6?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.882,
-      "last_bid": 0.811,
-      "shares": 11.3379,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-07T05:00:00Z",
-      "opened_at": "2026-12-04T19:58:35.634608+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "7401045",
+      "token_id": "93452367589932442789818780057485259711915006933212065322879776834713677579750",
+      "question": "Will FC Barcelona win on 2026-12-05?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.831,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-05T20:00:00Z",
+      "created_ts": 1796425045.4633358
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -268,10 +267,17 @@
       "reason": "觸發止盈鎖利",
       "pnl": 0.5824,
       "closed_at": "2026-12-04T15:40:23.653054+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $42,000 November 30-December 6?",
+      "outcome": "No",
+      "reason": "觸發12%硬止損",
+      "pnl": -3.8354,
+      "closed_at": "2026-12-04T22:57:26.314782+00:00"
     }
   ],
-  "total_fees": 3.109,
+  "total_fees": 3.2029,
   "total_slippage": 0.0,
-  "realized_pnl": -48.7256,
-  "updated_at": "2026-12-04T22:37:33.842611+00:00"
+  "realized_pnl": -52.561,
+  "updated_at": "2026-12-04T22:57:27.050690+00:00"
 }
