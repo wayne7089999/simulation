@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 20.692,
+  "cash": 21.2744,
   "positions": [
     {
       "market_id": "2695686",
@@ -17,33 +17,32 @@
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
     },
     {
-      "market_id": "7397546",
-      "token_id": "76372528787376441695322722158040849651401042997733608013739048370193827949011",
-      "question": "Will the price of Bitcoin be above $56,000 on December 4?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.928,
-      "last_bid": 0.978,
-      "shares": 10.7759,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-04T17:00:00Z",
-      "opened_at": "2026-12-04T03:12:57.682966+00:00"
-    },
-    {
       "market_id": "3215008",
       "token_id": "111662129652828266889360374468657435151479595863413519836161861837506140152890",
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.946,
-      "last_bid": 0.961,
+      "last_bid": 0.964,
       "shares": 10.5708,
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
       "opened_at": "2026-12-04T04:19:57.693949+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "7560156",
+      "token_id": "870838727415001204496655630812050794990666087053729961858595342996253704192",
+      "question": "Counter-Strike: FURIA vs THE ONE - Map 2 Winner",
+      "outcome": "FURIA",
+      "outcome_index": 0,
+      "limit_price": 0.931,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-04T20:20:00Z",
+      "created_ts": 1796398823.1974087
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -261,10 +260,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -1.6628,
       "closed_at": "2026-12-04T02:53:21.641336+00:00"
+    },
+    {
+      "question": "Will the price of Bitcoin be above $56,000 on December 4?",
+      "outcome": "No",
+      "reason": "觸發止盈鎖利",
+      "pnl": 0.5824,
+      "closed_at": "2026-12-04T15:40:23.653054+00:00"
     }
   ],
-  "total_fees": 2.9478,
+  "total_fees": 3.109,
   "total_slippage": 0.0,
-  "realized_pnl": -49.308,
-  "updated_at": "2026-12-04T14:55:36.518648+00:00"
+  "realized_pnl": -48.7256,
+  "updated_at": "2026-12-04T15:40:24.268339+00:00"
 }
