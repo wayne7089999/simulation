@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 15.0917,
+  "cash": 15.6069,
   "positions": [
     {
       "market_id": "2695686",
@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.967,
+      "last_bid": 0.966,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -28,22 +28,21 @@
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
       "opened_at": "2026-12-04T04:19:57.693949+00:00"
-    },
-    {
-      "market_id": "7579473",
-      "token_id": "695861698911669291851291563418785150658678319661113506884369456656346513408",
-      "question": "Counter-Strike: Natus Vincere vs BB Team - Map 2 Winner",
-      "outcome": "Natus Vincere",
-      "outcome_index": 0,
-      "entry_price": 0.951,
-      "last_bid": 0.951,
-      "shares": 10.5152,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-05T14:20:00Z",
-      "opened_at": "2026-12-05T10:24:08.135426+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "7579488",
+      "token_id": "827868664555745225825963103257899473931968910806024771410849642247660503040",
+      "question": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "Aurora Gaming",
+      "outcome_index": 0,
+      "limit_price": 0.951,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-05T16:50:00Z",
+      "created_ts": 1796475853.5638094
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -282,10 +281,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -2.3473,
       "closed_at": "2026-12-05T09:57:28.462267+00:00"
+    },
+    {
+      "question": "Counter-Strike: Natus Vincere vs BB Team - Map 2 Winner",
+      "outcome": "Natus Vincere",
+      "reason": "到期結算勝出",
+      "pnl": 0.5152,
+      "closed_at": "2026-12-05T13:04:14.352297+00:00"
     }
   ],
   "total_fees": 3.3194,
   "total_slippage": 0.0,
-  "realized_pnl": -54.9083,
-  "updated_at": "2026-12-05T12:18:22.543611+00:00"
+  "realized_pnl": -54.3931,
+  "updated_at": "2026-12-05T13:04:14.841612+00:00"
 }
