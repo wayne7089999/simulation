@@ -32,15 +32,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7401045",
-      "token_id": "93452367589932442789818780057485259711915006933212065322879776834713677579750",
-      "question": "Will FC Barcelona win on 2026-12-05?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "limit_price": 0.831,
+      "market_id": "7425143",
+      "token_id": "65964176833714853013494224859004165325443363419651422478500590417852728613948",
+      "question": "Will the price of Bitcoin be above $50,000 on December 5?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.918,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-05T20:00:00Z",
-      "created_ts": 1796425045.4633358
+      "end_date": "2026-12-05T17:00:00Z",
+      "created_ts": 1796433956.8627062
     }
   ],
   "closed_trades": [
@@ -279,5 +279,5 @@
   "total_fees": 3.2029,
   "total_slippage": 0.0,
   "realized_pnl": -52.561,
-  "updated_at": "2026-12-05T00:39:17.523670+00:00"
+  "updated_at": "2026-12-05T01:25:57.782400+00:00"
 }
