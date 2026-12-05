@@ -23,7 +23,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.946,
-      "last_bid": 0.966,
+      "last_bid": 0.965,
       "shares": 10.5708,
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
@@ -32,15 +32,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7579478",
-      "token_id": "592578097812488557548939987718793823594726389898806989811618389192368717825",
-      "question": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
-      "outcome": "Vitality",
+      "market_id": "7579492",
+      "token_id": "872744397598420711492065398823020249645823005392476012642787809478349684737",
+      "question": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "outcome": "MOUZ",
       "outcome_index": 1,
-      "limit_price": 0.861,
+      "limit_price": 0.901,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-05T12:00:00Z",
-      "created_ts": 1796451118.6462648
+      "end_date": "2026-12-05T14:00:00Z",
+      "created_ts": 1796459382.3344316
     }
   ],
   "closed_trades": [
@@ -279,5 +279,5 @@
   "total_fees": 3.2029,
   "total_slippage": 0.0,
   "realized_pnl": -52.561,
-  "updated_at": "2026-12-05T08:03:50.716668+00:00"
+  "updated_at": "2026-12-05T08:29:43.298439+00:00"
 }
