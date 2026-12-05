@@ -28,21 +28,22 @@
       "cost_usdc": 10.0,
       "end_date": "2026-12-09T23:59:00Z",
       "opened_at": "2026-12-04T04:19:57.693949+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7579488",
       "token_id": "827868664555745225825963103257899473931968910806024771410849642247660503040",
       "question": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
       "outcome": "Aurora Gaming",
       "outcome_index": 0,
-      "limit_price": 0.951,
-      "usdc_amount": 10.0,
+      "entry_price": 0.951,
+      "last_bid": 0.951,
+      "shares": 10.5152,
+      "cost_usdc": 10.0,
       "end_date": "2026-12-05T16:50:00Z",
-      "created_ts": 1796475853.5638094
+      "opened_at": "2026-12-05T13:37:24.113084+00:00"
     }
   ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -293,5 +294,5 @@
   "total_fees": 3.3194,
   "total_slippage": 0.0,
   "realized_pnl": -54.3931,
-  "updated_at": "2026-12-05T13:04:14.841612+00:00"
+  "updated_at": "2026-12-05T13:37:24.113127+00:00"
 }
