@@ -19,15 +19,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7675372",
-      "token_id": "645964741544113849141430594145578751976509001006905704556184177974639067137",
-      "question": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-      "outcome": "Vitality",
+      "market_id": "6364436",
+      "token_id": "110234370526287683894729327696614873707144855943099848995226737849576275505124",
+      "question": "Government shutdown by December 12?",
+      "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.841,
+      "limit_price": 0.881,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-11T15:00:00Z",
-      "created_ts": 1796861409.1917336
+      "end_date": "2026-12-13T04:59:00Z",
+      "created_ts": 1796868780.019597
     }
   ],
   "closed_trades": [
@@ -294,5 +294,5 @@
   "total_fees": 3.403,
   "total_slippage": 0.0,
   "realized_pnl": -58.3328,
-  "updated_at": "2026-12-10T00:15:48.109592+00:00"
+  "updated_at": "2026-12-10T02:13:00.457290+00:00"
 }
