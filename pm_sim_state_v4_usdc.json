@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.96,
+      "last_bid": 0.963,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -27,7 +27,7 @@
       "limit_price": 0.841,
       "usdc_amount": 10.0,
       "end_date": "2026-12-11T15:00:00Z",
-      "created_ts": 1796852648.9103155
+      "created_ts": 1796861409.1917336
     }
   ],
   "closed_trades": [
@@ -294,5 +294,5 @@
   "total_fees": 3.403,
   "total_slippage": 0.0,
   "realized_pnl": -58.3328,
-  "updated_at": "2026-12-09T23:00:36.783620+00:00"
+  "updated_at": "2026-12-10T00:10:10.038678+00:00"
 }
