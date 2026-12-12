@@ -24,10 +24,10 @@
       "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.915,
+      "limit_price": 0.929,
       "usdc_amount": 10.0,
       "end_date": "2026-12-15T04:59:00Z",
-      "created_ts": 1797050219.3490841
+      "created_ts": 1797058788.6300185
     }
   ],
   "closed_trades": [
@@ -301,5 +301,5 @@
   "total_fees": 3.5712,
   "total_slippage": 0.0,
   "realized_pnl": -57.2865,
-  "updated_at": "2026-12-12T06:10:35.104037+00:00"
+  "updated_at": "2026-12-12T06:59:49.161445+00:00"
 }
