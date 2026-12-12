@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 21.6672,
+  "cash": 22.7135,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,22 +15,21 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "6364436",
-      "token_id": "110234370526287683894729327696614873707144855943099848995226737849576275505124",
-      "question": "Government shutdown by December 12?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.881,
-      "last_bid": 0.969,
-      "shares": 11.3507,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-13T04:59:00Z",
-      "opened_at": "2026-12-10T04:02:31.782561+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "6053357",
+      "token_id": "42958873112596589793251043384325425559012062498511874545355582006276626511044",
+      "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+      "outcome": "Joshua",
+      "outcome_index": 1,
+      "limit_price": 0.851,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-12T04:59:00Z",
+      "created_ts": 1797042671.228897
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -290,10 +289,17 @@
       "reason": "到期結算勝出",
       "pnl": 0.5708,
       "closed_at": "2026-12-09T21:44:09.263413+00:00"
+    },
+    {
+      "question": "Government shutdown by December 12?",
+      "outcome": "No",
+      "reason": "觸發止盈鎖利",
+      "pnl": 1.0463,
+      "closed_at": "2026-12-12T02:31:11.619077+00:00"
     }
   ],
-  "total_fees": 3.403,
+  "total_fees": 3.5712,
   "total_slippage": 0.0,
-  "realized_pnl": -58.3328,
-  "updated_at": "2026-12-12T00:58:20.805376+00:00"
+  "realized_pnl": -57.2865,
+  "updated_at": "2026-12-12T02:31:11.790693+00:00"
 }
