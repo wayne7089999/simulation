@@ -23,7 +23,7 @@
       "outcome": "FURIA",
       "outcome_index": 1,
       "entry_price": 0.921,
-      "last_bid": 0.921,
+      "last_bid": 0.9,
       "shares": 10.8578,
       "cost_usdc": 10.0,
       "end_date": "2026-12-13T16:50:00Z",
@@ -323,5 +323,5 @@
   "total_fees": 3.957,
   "total_slippage": 0.0,
   "realized_pnl": -61.9534,
-  "updated_at": "2026-12-13T14:02:47.471705+00:00"
+  "updated_at": "2026-12-13T14:30:20.598119+00:00"
 }
