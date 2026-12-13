@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 18.9044,
+  "cash": 16.4978,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,22 +15,21 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7797650",
-      "token_id": "620310819558244797393625918726401173982761896549744805564126561805895991296",
-      "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-      "outcome": "Team Yandex",
-      "outcome_index": 0,
-      "entry_price": 0.921,
-      "last_bid": 0.82,
-      "shares": 10.8578,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-13T21:40:00Z",
-      "opened_at": "2026-12-13T19:57:06.813784+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "7509327",
+      "token_id": "57203327504583731108034754662165672873082484077982134191067760140816134002078",
+      "question": "Chiefs vs. Bengals: O/U 48.5",
+      "outcome": "Over",
+      "outcome_index": 0,
+      "limit_price": 0.911,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-13T21:25:00Z",
+      "created_ts": 1797194778.9300826
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -325,10 +324,17 @@
       "reason": "到期結算勝出",
       "pnl": 0.8578,
       "closed_at": "2026-12-13T16:31:09.553668+00:00"
+    },
+    {
+      "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
+      "outcome": "Team Yandex",
+      "reason": "觸發12%硬止損",
+      "pnl": -2.4066,
+      "closed_at": "2026-12-13T20:46:19.519247+00:00"
     }
   ],
-  "total_fees": 3.957,
+  "total_fees": 4.0726,
   "total_slippage": 0.0,
-  "realized_pnl": -61.0956,
-  "updated_at": "2026-12-13T20:22:35.898720+00:00"
+  "realized_pnl": -63.5022,
+  "updated_at": "2026-12-13T20:46:19.965457+00:00"
 }
