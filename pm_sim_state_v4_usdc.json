@@ -19,15 +19,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7442363",
-      "token_id": "24428544055349134023405596622848681773047157118028254412853299229077341649963",
-      "question": "Bears vs. Dolphins",
-      "outcome": "Bears",
-      "outcome_index": 0,
+      "market_id": "7770281",
+      "token_id": "488092718125636780688129190267734127870793235582006449163993344593157423105",
+      "question": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+      "outcome": "FURIA",
+      "outcome_index": 1,
       "limit_price": 0.921,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-13T18:00:00Z",
-      "created_ts": 1797157932.429019
+      "end_date": "2026-12-13T16:50:00Z",
+      "created_ts": 1797165217.934493
     }
   ],
   "closed_trades": [
@@ -322,5 +322,5 @@
   "total_fees": 3.957,
   "total_slippage": 0.0,
   "realized_pnl": -61.9534,
-  "updated_at": "2026-12-13T11:50:38.456557+00:00"
+  "updated_at": "2026-12-13T12:33:38.607090+00:00"
 }
