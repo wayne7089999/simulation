@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.973,
+      "last_bid": 0.972,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -23,7 +23,7 @@
       "outcome": "Team Yandex",
       "outcome_index": 0,
       "entry_price": 0.921,
-      "last_bid": 0.921,
+      "last_bid": 0.82,
       "shares": 10.8578,
       "cost_usdc": 10.0,
       "end_date": "2026-12-13T21:40:00Z",
@@ -330,5 +330,5 @@
   "total_fees": 3.957,
   "total_slippage": 0.0,
   "realized_pnl": -61.0956,
-  "updated_at": "2026-12-13T19:57:06.813828+00:00"
+  "updated_at": "2026-12-13T20:22:35.898720+00:00"
 }
