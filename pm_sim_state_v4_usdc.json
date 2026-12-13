@@ -10,26 +10,27 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.972,
+      "last_bid": 0.973,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    }
-  ],
-  "pending_orders": [
+    },
     {
       "market_id": "7797650",
       "token_id": "620310819558244797393625918726401173982761896549744805564126561805895991296",
       "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
       "outcome": "Team Yandex",
       "outcome_index": 0,
-      "limit_price": 0.921,
-      "usdc_amount": 10.0,
+      "entry_price": 0.921,
+      "last_bid": 0.921,
+      "shares": 10.8578,
+      "cost_usdc": 10.0,
       "end_date": "2026-12-13T21:40:00Z",
-      "created_ts": 1797186821.1671686
+      "opened_at": "2026-12-13T19:57:06.813784+00:00"
     }
   ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -329,5 +330,5 @@
   "total_fees": 3.957,
   "total_slippage": 0.0,
   "realized_pnl": -61.0956,
-  "updated_at": "2026-12-13T18:52:31.744271+00:00"
+  "updated_at": "2026-12-13T19:57:06.813828+00:00"
 }
