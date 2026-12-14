@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.901,
-      "last_bid": 0.972,
+      "last_bid": 0.971,
       "shares": 11.0988,
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
@@ -19,15 +19,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7787345",
-      "token_id": "461680154226613991698118660225910705966709861217555667087570082687736610817",
-      "question": "Will Bitcoin dip to $47,000 on December 13?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "limit_price": 0.821,
+      "market_id": "7788883",
+      "token_id": "461978441844682564418152785390426501566051319103156147560150128759882645504",
+      "question": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
+      "outcome": "Fnatic",
+      "outcome_index": 0,
+      "limit_price": 0.891,
       "usdc_amount": 10.0,
-      "end_date": "2026-12-14T05:00:00Z",
-      "created_ts": 1797209648.1155446
+      "end_date": "2026-12-14T07:00:00Z",
+      "created_ts": 1797217067.9516728
     }
   ],
   "closed_trades": [
@@ -336,5 +336,5 @@
   "total_fees": 4.0726,
   "total_slippage": 0.0,
   "realized_pnl": -63.5022,
-  "updated_at": "2026-12-14T01:04:50.662106+00:00"
+  "updated_at": "2026-12-14T02:57:48.326321+00:00"
 }
