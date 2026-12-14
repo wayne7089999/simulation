@@ -19,15 +19,15 @@
   ],
   "pending_orders": [
     {
-      "market_id": "7748255",
-      "token_id": "745203235643170681778313791302703285971833814698506058159194287296540049409",
-      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "market_id": "7787345",
+      "token_id": "461680154226613991698118660225910705966709861217555667087570082687736610817",
+      "question": "Will Bitcoin dip to $47,000 on December 13?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.944,
+      "limit_price": 0.821,
       "usdc_amount": 10.0,
       "end_date": "2026-12-14T05:00:00Z",
-      "created_ts": 1797202216.2426257
+      "created_ts": 1797209648.1155446
     }
   ],
   "closed_trades": [
@@ -336,5 +336,5 @@
   "total_fees": 4.0726,
   "total_slippage": 0.0,
   "realized_pnl": -63.5022,
-  "updated_at": "2026-12-13T23:49:42.906389+00:00"
+  "updated_at": "2026-12-14T00:54:08.769441+00:00"
 }
