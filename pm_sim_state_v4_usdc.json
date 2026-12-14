@@ -1,7 +1,7 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 16.4978,
+  "cash": 24.8996,
   "positions": [
     {
       "market_id": "2695686",
@@ -15,19 +15,6 @@
       "cost_usdc": 10.0,
       "end_date": "2026-11-30T04:59:00Z",
       "opened_at": "2026-11-29T13:48:03.373325+00:00"
-    },
-    {
-      "market_id": "7660144",
-      "token_id": "799813902692488855283208528621282975482747397521841037438322647671859314688",
-      "question": "Will the price of Bitcoin be above $46,000 on December 14?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "entry_price": 0.891,
-      "last_bid": 0.891,
-      "shares": 11.2233,
-      "cost_usdc": 10.0,
-      "end_date": "2026-12-14T17:00:00Z",
-      "opened_at": "2026-12-14T09:27:24.192552+00:00"
     }
   ],
   "pending_orders": [],
@@ -332,10 +319,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -2.4066,
       "closed_at": "2026-12-13T20:46:19.519247+00:00"
+    },
+    {
+      "question": "Will the price of Bitcoin be above $46,000 on December 14?",
+      "outcome": "Yes",
+      "reason": "觸發12%硬止損",
+      "pnl": -1.5982,
+      "closed_at": "2026-12-14T09:52:05.743971+00:00"
     }
   ],
-  "total_fees": 4.0726,
+  "total_fees": 4.2005,
   "total_slippage": 0.0,
-  "realized_pnl": -63.5022,
-  "updated_at": "2026-12-14T09:27:24.192586+00:00"
+  "realized_pnl": -65.1004,
+  "updated_at": "2026-12-14T09:52:05.744009+00:00"
 }
