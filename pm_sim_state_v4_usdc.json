@@ -10,10 +10,10 @@
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.857,
+      "limit_price": 0.866,
       "usdc_amount": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798559050.8189907
+      "created_ts": 1798581395.786209
     },
     {
       "market_id": "8102653",
@@ -24,7 +24,7 @@
       "limit_price": 0.941,
       "usdc_amount": 10.0,
       "end_date": "2026-12-31T04:59:00Z",
-      "created_ts": 1798559050.8189907
+      "created_ts": 1798581395.786209
     }
   ],
   "closed_trades": [
@@ -347,5 +347,5 @@
   "total_fees": 4.3647,
   "total_slippage": 0.0,
   "realized_pnl": -64.3212,
-  "updated_at": "2026-12-29T15:57:30.076166+00:00"
+  "updated_at": "2026-12-29T21:56:36.726414+00:00"
 }
