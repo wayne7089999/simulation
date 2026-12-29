@@ -1,23 +1,32 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 24.8996,
-  "positions": [
+  "cash": 15.6788,
+  "positions": [],
+  "pending_orders": [
     {
-      "market_id": "2695686",
-      "token_id": "30446115040994756735976163960167805883187697808359254957130669387440187908610",
-      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+      "market_id": "2431414",
+      "token_id": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "entry_price": 0.901,
-      "last_bid": 0.984,
-      "shares": 11.0988,
-      "cost_usdc": 10.0,
-      "end_date": "2026-11-30T04:59:00Z",
-      "opened_at": "2026-11-29T13:48:03.373325+00:00"
+      "limit_price": 0.857,
+      "usdc_amount": 10.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "created_ts": 1798559050.8189907
+    },
+    {
+      "market_id": "8102653",
+      "token_id": "893412825920090589014917626624550040497432326943934292374886383694131494912",
+      "question": "US x Cuba effective ceasefire continues through December 30, 2026?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.941,
+      "usdc_amount": 10.0,
+      "end_date": "2026-12-31T04:59:00Z",
+      "created_ts": 1798559050.8189907
     }
   ],
-  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -326,10 +335,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -1.5982,
       "closed_at": "2026-12-14T09:52:05.743971+00:00"
+    },
+    {
+      "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+      "outcome": "Yes",
+      "reason": "觸發止盈鎖利",
+      "pnl": 0.7792,
+      "closed_at": "2026-12-29T15:44:11.134643+00:00"
     }
   ],
-  "total_fees": 4.2005,
+  "total_fees": 4.3647,
   "total_slippage": 0.0,
-  "realized_pnl": -65.1004,
-  "updated_at": "2026-12-29T07:32:34.532721+00:00"
+  "realized_pnl": -64.3212,
+  "updated_at": "2026-12-29T15:44:11.531820+00:00"
 }
