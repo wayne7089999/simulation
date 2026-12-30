@@ -10,10 +10,10 @@
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.9,
+      "limit_price": 0.914,
       "usdc_amount": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798598305.8736522
+      "created_ts": 1798624393.6784782
     },
     {
       "market_id": "8102654",
@@ -21,10 +21,10 @@
       "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.911,
+      "limit_price": 0.921,
       "usdc_amount": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798598305.8736522
+      "created_ts": 1798624393.6784782
     }
   ],
   "closed_trades": [
@@ -347,5 +347,5 @@
   "total_fees": 4.3647,
   "total_slippage": 0.0,
   "realized_pnl": -64.3212,
-  "updated_at": "2026-12-30T02:39:52.871243+00:00"
+  "updated_at": "2026-12-30T09:53:14.526803+00:00"
 }
