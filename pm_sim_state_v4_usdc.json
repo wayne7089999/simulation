@@ -2,29 +2,32 @@
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
   "cash": 15.6788,
-  "positions": [],
-  "pending_orders": [
+  "positions": [
     {
       "market_id": "2431414",
       "token_id": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.914,
-      "usdc_amount": 10.0,
+      "entry_price": 0.914,
+      "last_bid": 0.914,
+      "shares": 10.9409,
+      "cost_usdc": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798624393.6784782
-    },
+      "opened_at": "2026-12-30T20:28:26.299439+00:00"
+    }
+  ],
+  "pending_orders": [
     {
       "market_id": "8102654",
       "token_id": "725984745708136985629838645119118447682698148096228920326540492245412347904",
       "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.921,
+      "limit_price": 0.941,
       "usdc_amount": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798624393.6784782
+      "created_ts": 1798662506.1030993
     }
   ],
   "closed_trades": [
@@ -347,5 +350,5 @@
   "total_fees": 4.3647,
   "total_slippage": 0.0,
   "realized_pnl": -64.3212,
-  "updated_at": "2026-12-30T09:58:44.591035+00:00"
+  "updated_at": "2026-12-30T20:28:26.880101+00:00"
 }
