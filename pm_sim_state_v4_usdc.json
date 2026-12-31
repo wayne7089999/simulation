@@ -10,7 +10,7 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.941,
-      "last_bid": 0.965,
+      "last_bid": 0.978,
       "shares": 10.627,
       "cost_usdc": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
@@ -24,10 +24,10 @@
       "question": "US x Iran effective ceasefire continues through December 31, 2026?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.872,
+      "limit_price": 0.871,
       "usdc_amount": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
-      "created_ts": 1798716189.8343756
+      "created_ts": 1798743313.5054822
     }
   ],
   "closed_trades": [
@@ -357,5 +357,5 @@
   "total_fees": 4.5268,
   "total_slippage": 0.0,
   "realized_pnl": -63.6737,
-  "updated_at": "2026-12-31T11:40:36.989611+00:00"
+  "updated_at": "2026-12-31T18:55:14.135382+00:00"
 }
