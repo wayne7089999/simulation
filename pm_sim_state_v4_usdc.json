@@ -1,21 +1,8 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 15.6788,
+  "cash": 16.3263,
   "positions": [
-    {
-      "market_id": "2431414",
-      "token_id": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "entry_price": 0.914,
-      "last_bid": 0.968,
-      "shares": 10.9409,
-      "cost_usdc": 10.0,
-      "end_date": "2027-01-01T04:59:00Z",
-      "opened_at": "2026-12-30T20:28:26.299439+00:00"
-    },
     {
       "market_id": "8102654",
       "token_id": "725984745708136985629838645119118447682698148096228920326540492245412347904",
@@ -23,14 +10,26 @@
       "outcome": "Yes",
       "outcome_index": 0,
       "entry_price": 0.941,
-      "last_bid": 0.92,
+      "last_bid": 0.957,
       "shares": 10.627,
       "cost_usdc": 10.0,
       "end_date": "2027-01-01T04:59:00Z",
       "opened_at": "2026-12-30T22:51:10.410568+00:00"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "market_id": "7488575",
+      "token_id": "30329922364684464355834849079657514685759809348162294798960572243861858209516",
+      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "outcome": "No",
+      "outcome_index": 1,
+      "limit_price": 0.872,
+      "usdc_amount": 10.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "created_ts": 1798716189.8343756
+    }
+  ],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -346,10 +345,17 @@
       "reason": "觸發止盈鎖利",
       "pnl": 0.7792,
       "closed_at": "2026-12-29T15:44:11.134643+00:00"
+    },
+    {
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "outcome": "Yes",
+      "reason": "觸發止盈鎖利",
+      "pnl": 0.6475,
+      "closed_at": "2026-12-31T11:23:10.052757+00:00"
     }
   ],
-  "total_fees": 4.3647,
+  "total_fees": 4.5268,
   "total_slippage": 0.0,
-  "realized_pnl": -64.3212,
-  "updated_at": "2026-12-31T03:39:01.523568+00:00"
+  "realized_pnl": -63.6737,
+  "updated_at": "2026-12-31T11:23:10.496600+00:00"
 }
