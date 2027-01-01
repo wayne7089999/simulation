@@ -1,33 +1,33 @@
 {
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
-  "cash": 16.7416,
+  "cash": 15.0328,
   "positions": [
-    {
-      "market_id": "8139997",
-      "token_id": "648275722614066832852556892734679524923507005165270607531025117511392690176",
-      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-      "outcome": "Yes",
-      "outcome_index": 0,
-      "entry_price": 0.891,
-      "last_bid": 0.891,
-      "shares": 11.2233,
-      "cost_usdc": 10.0,
-      "end_date": "2027-01-03T04:59:00Z",
-      "opened_at": "2027-01-01T13:51:30.477564+00:00"
-    }
-  ],
-  "pending_orders": [
     {
       "market_id": "7978155",
       "token_id": "1146797849121373603098230464159456861435410897779097544800021891541094109441",
       "question": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
       "outcome": "No",
       "outcome_index": 1,
-      "limit_price": 0.887,
-      "usdc_amount": 10.0,
+      "entry_price": 0.887,
+      "last_bid": 0.887,
+      "shares": 11.274,
+      "cost_usdc": 10.0,
       "end_date": "2027-01-01T17:00:00Z",
-      "created_ts": 1798811490.2225199
+      "opened_at": "2027-01-01T16:02:14.945304+00:00"
+    }
+  ],
+  "pending_orders": [
+    {
+      "market_id": "8139999",
+      "token_id": "469169214594052986521001818473461029250393200739894249496552871074709110784",
+      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+      "outcome": "Yes",
+      "outcome_index": 0,
+      "limit_price": 0.928,
+      "usdc_amount": 10.0,
+      "end_date": "2027-01-02T04:59:00Z",
+      "created_ts": 1798819334.5174289
     }
   ],
   "closed_trades": [
@@ -359,10 +359,17 @@
       "reason": "觸發止盈鎖利",
       "pnl": 0.4153,
       "closed_at": "2027-01-01T05:23:26.000932+00:00"
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
+      "outcome": "Yes",
+      "reason": "觸發12%硬止損",
+      "pnl": -1.7088,
+      "closed_at": "2027-01-01T16:02:14.760362+00:00"
     }
   ],
-  "total_fees": 4.6854,
+  "total_fees": 4.8117,
   "total_slippage": 0.0,
-  "realized_pnl": -63.2584,
-  "updated_at": "2027-01-01T13:51:30.677509+00:00"
+  "realized_pnl": -64.9672,
+  "updated_at": "2027-01-01T16:02:15.168946+00:00"
 }
