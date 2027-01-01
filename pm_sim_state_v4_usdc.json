@@ -10,10 +10,10 @@
       "question": "Israel x Iran ceasefire continues through January 1, 2027?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.931,
+      "limit_price": 0.935,
       "usdc_amount": 10.0,
       "end_date": "2027-01-02T04:59:00Z",
-      "created_ts": 1798781005.714066
+      "created_ts": 1798788875.0893354
     },
     {
       "market_id": "8139997",
@@ -21,10 +21,10 @@
       "question": "Israel x Iran ceasefire continues through January 2, 2027?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.871,
+      "limit_price": 0.891,
       "usdc_amount": 10.0,
       "end_date": "2027-01-03T04:59:00Z",
-      "created_ts": 1798781005.714066
+      "created_ts": 1798788875.0893354
     }
   ],
   "closed_trades": [
@@ -361,5 +361,5 @@
   "total_fees": 4.6854,
   "total_slippage": 0.0,
   "realized_pnl": -63.2584,
-  "updated_at": "2027-01-01T05:23:26.577820+00:00"
+  "updated_at": "2027-01-01T07:34:35.587202+00:00"
 }
