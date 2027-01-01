@@ -2,32 +2,18 @@
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
   "cash": 15.0328,
-  "positions": [
-    {
-      "market_id": "7978155",
-      "token_id": "1146797849121373603098230464159456861435410897779097544800021891541094109441",
-      "question": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
-      "outcome": "No",
-      "outcome_index": 1,
-      "entry_price": 0.887,
-      "last_bid": 0.887,
-      "shares": 11.274,
-      "cost_usdc": 10.0,
-      "end_date": "2027-01-01T17:00:00Z",
-      "opened_at": "2027-01-01T16:02:14.945304+00:00"
-    }
-  ],
+  "positions": [],
   "pending_orders": [
     {
-      "market_id": "8139999",
-      "token_id": "469169214594052986521001818473461029250393200739894249496552871074709110784",
-      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-      "outcome": "Yes",
+      "market_id": "7908836",
+      "token_id": "552452972159332084708471725268734395856896975990877446482473438993090347008",
+      "question": "Spurs vs. Wizards",
+      "outcome": "Spurs",
       "outcome_index": 0,
-      "limit_price": 0.928,
+      "limit_price": 0.821,
       "usdc_amount": 10.0,
-      "end_date": "2027-01-02T04:59:00Z",
-      "created_ts": 1798819334.5174289
+      "end_date": "2027-01-01T22:00:00Z",
+      "created_ts": 1798837578.9227242
     }
   ],
   "closed_trades": [
@@ -366,10 +352,17 @@
       "reason": "觸發12%硬止損",
       "pnl": -1.7088,
       "closed_at": "2027-01-01T16:02:14.760362+00:00"
+    },
+    {
+      "question": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+      "outcome": "No",
+      "reason": "到期結算歸零",
+      "pnl": -10.0,
+      "closed_at": "2027-01-01T21:06:18.945403+00:00"
     }
   ],
   "total_fees": 4.8117,
   "total_slippage": 0.0,
-  "realized_pnl": -64.9672,
-  "updated_at": "2027-01-01T16:02:15.168946+00:00"
+  "realized_pnl": -74.9672,
+  "updated_at": "2027-01-01T21:06:19.178991+00:00"
 }
