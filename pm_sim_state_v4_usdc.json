@@ -5,15 +5,15 @@
   "positions": [],
   "pending_orders": [
     {
-      "market_id": "7908836",
-      "token_id": "552452972159332084708471725268734395856896975990877446482473438993090347008",
-      "question": "Spurs vs. Wizards",
-      "outcome": "Spurs",
+      "market_id": "8123291",
+      "token_id": "644859303267549484214020587074488945584072048894180307303844195748575969280",
+      "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
+      "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.821,
+      "limit_price": 0.831,
       "usdc_amount": 10.0,
-      "end_date": "2027-01-01T22:00:00Z",
-      "created_ts": 1798837578.9227242
+      "end_date": "2027-01-06T04:59:00Z",
+      "created_ts": 1798855055.6115093
     }
   ],
   "closed_trades": [
@@ -364,5 +364,5 @@
   "total_fees": 4.8117,
   "total_slippage": 0.0,
   "realized_pnl": -74.9672,
-  "updated_at": "2027-01-01T22:11:34.609969+00:00"
+  "updated_at": "2027-01-02T01:57:36.147791+00:00"
 }
