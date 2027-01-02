@@ -2,20 +2,22 @@
   "strategy": "v5.0_conservative_maker",
   "initial_capital": 100.0,
   "cash": 15.0328,
-  "positions": [],
-  "pending_orders": [
+  "positions": [
     {
       "market_id": "8123291",
       "token_id": "644859303267549484214020587074488945584072048894180307303844195748575969280",
       "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
       "outcome": "Yes",
       "outcome_index": 0,
-      "limit_price": 0.831,
-      "usdc_amount": 10.0,
+      "entry_price": 0.831,
+      "last_bid": 0.831,
+      "shares": 12.0337,
+      "cost_usdc": 10.0,
       "end_date": "2027-01-06T04:59:00Z",
-      "created_ts": 1798855055.6115093
+      "opened_at": "2027-01-02T08:48:19.093436+00:00"
     }
   ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "question": "Counter-Strike: Eternal Fire vs Lynn Vision (BO3) - PGL Major Singapore Stage 2",
@@ -364,5 +366,5 @@
   "total_fees": 4.8117,
   "total_slippage": 0.0,
   "realized_pnl": -74.9672,
-  "updated_at": "2027-01-02T02:45:16.687986+00:00"
+  "updated_at": "2027-01-02T08:48:19.093492+00:00"
 }
